@@ -1,17 +1,17 @@
 --| `sort` sorts a `List` of `Natural`s in ascending order
 let greaterThanEqual =
         missing
-          sha256:30ebfab0febd7aa0ccccfdf3dc36ee6d50f0117f35dd4a9b034750b7e885a1a4
+          sha256:caed6342ed5d2cc5beaaafac9a323f66c0e48f1baf0c3b60859b0fd6a8ff2824
       ? ./greaterThanEqual.dhall
 
 let listMin =
         missing
-          sha256:ee70b0d010bbca6012162e8ae1f6e9d9bd10a152675509b0f23145b98b5d43c6
+          sha256:a207325dbb1e7047ec2fd8ff46302ec61df05973c444d51bae530796fe4d727e
       ? ./listMin.dhall
 
 let List/partition =
         missing
-          sha256:38147ac6d750a6492736dd90cc967bf09aa405c499de943c64fab7b86ae02f03
+          sha256:d044e46f85e327ae5ccf9bd2bebc1bea9d3911925401268aa2501d064fb39b43
       ? ../List/partition.dhall
 
 let Accumulator = { sorted : List Natural, rest : List Natural }

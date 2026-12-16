@@ -1,1 +1,1 @@
-∀(xs : List Bool) → Bool
+∀(_b0 : List Bool) → Bool

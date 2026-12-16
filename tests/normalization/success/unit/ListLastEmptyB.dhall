@@ -1,1 +1,1 @@
-λ(T : Type) → None T
+λ(_ : Type) → None _

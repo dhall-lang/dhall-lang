@@ -1,1 +1,1 @@
-∀(r : { z : Natural }) → { x : { y : Natural, z : Natural } }
+∀(_b0 : { z : Natural }) → { x : { y : Natural, z : Natural } }

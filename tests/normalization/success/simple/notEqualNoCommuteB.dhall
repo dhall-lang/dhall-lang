@@ -1,1 +1,1 @@
-λ(x : Bool) → x != True
+λ(_ : Bool) → _ != True

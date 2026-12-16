@@ -1,1 +1,1 @@
-λ(f : Bool → Natural) → λ(x : Bool) → f x
+λ(_ : Bool → Natural) → λ(_ : Bool) → _@1 _

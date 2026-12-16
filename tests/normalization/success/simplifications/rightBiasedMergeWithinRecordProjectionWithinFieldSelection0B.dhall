@@ -1,1 +1,1 @@
-λ(x : { a : Bool, b : Bool }) → 0
+λ(_ : { a : Bool, b : Bool }) → 0

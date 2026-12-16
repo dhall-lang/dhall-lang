@@ -1,1 +1,1 @@
-λ(x : { a : Bool }) → λ(y : { b : Bool }) → x ∧ y
+λ(_ : { a : Bool }) → λ(_ : { b : Bool }) → _@1 ∧ _

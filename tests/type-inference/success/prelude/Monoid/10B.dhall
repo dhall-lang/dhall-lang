@@ -1,1 +1,1 @@
-∀(xs : List Text) → Text
+∀(_b0 : List Text) → Text

@@ -1,1 +1,1 @@
-λ(T : Type) → [] : List T
+λ(_ : Type) → [] : List _

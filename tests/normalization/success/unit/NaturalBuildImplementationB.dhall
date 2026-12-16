@@ -1,2 +1,1 @@
-  λ(f : ∀(natural : Type) → (natural → natural) → natural → natural)
-→ f Natural (λ(x : Natural) → x + 1) 0
+λ(_ : Type → (_ → _@1) → _@1 → _@2) → _ Natural (λ(_ : Natural) → _ + 1) 0

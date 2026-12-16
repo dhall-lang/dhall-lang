@@ -5,6 +5,22 @@ file.
 
 For more info about our versioning policy, see [versioning.md](standard/versioning.md).
 
+## `v24.0.0`
+
+Breaking changes:
+
+* The stored normal form is NFLB (`⇝`), not the let-free β-normal form
+
+  Semantic integrity checks and the semantic cache hash `encode` of `⇝`.
+  Every published `sha256:` changes, including the Prelude. Old
+  semantic-cache files miss. β-equivalence is unchanged: unfolding an NFLB
+  and running `⇥` recovers the α-normal form of the β-normal form.
+  `let` label 25 is unchanged. See
+  [nflb-normalization.md](standard/nflb-normalization.md).
+
+  The unreleased `v23.2.0` notes below are included in this version. No
+  `v23.2.0` release was cut.
+
 ## `v23.2.0`
 
 Other changes:
@@ -19,8 +35,8 @@ Other changes:
   * Clarify that unhashed imports need not be αβ-normalized when inlined
 
     Import resolution still type-checks each imported expression in an empty
-    context.  Integrity checks and the semantic cache are unchanged: they hash
-    and store the encoded αβ-normal form.  Implementations MAY skip
+    context.  Integrity checks and the semantic cache hash and store `⇝`
+    (see the `v24.0.0` notes).  Implementations MAY skip
     β-normalization (and α-normalization) of unhashed imports when substituting
     them into the parent; the final program is still normalized when the
     caller asks for a normal form.

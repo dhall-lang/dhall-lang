@@ -1,12 +1,12 @@
 --| `lessThan` checks if one Natural is strictly less than another.
 let greaterThanEqual =
         missing
-          sha256:30ebfab0febd7aa0ccccfdf3dc36ee6d50f0117f35dd4a9b034750b7e885a1a4
+          sha256:caed6342ed5d2cc5beaaafac9a323f66c0e48f1baf0c3b60859b0fd6a8ff2824
       ? ./greaterThanEqual.dhall
 
 let Bool/not =
         missing
-          sha256:723df402df24377d8a853afed08d9d69a0a6d86e2e5b2bac8960b0d4756c7dc4
+          sha256:f6f01e27ea5ff03c231b75dffff1eefb6d2f7f2933661df89783a6fb6d8ecad9
       ? ../Bool/not.dhall
 
 let lessThan

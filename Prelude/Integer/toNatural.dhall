@@ -3,7 +3,7 @@ Convert an `Integer` to an `Optional Natural`, with negative numbers becoming `N
 -}
 let nonNegative =
         missing
-          sha256:b463373f070df6b1c8c7082051e0810fee38b360bab35256187c8c2b6af5c663
+          sha256:0887689762015fe299ffff917ab134e09325b786ce966f70aa3d53d633d5bfcc
       ? ./nonNegative.dhall
 
 let toNatural

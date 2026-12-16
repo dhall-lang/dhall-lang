@@ -1,1 +1,1 @@
-λ(x : { c : Natural }) → x.{ c } ⫽ { a = 1 }
+λ(_ : { c : Natural }) → _.{ c } ⫽ { a = 1 }

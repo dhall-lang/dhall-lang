@@ -1,1 +1,1 @@
-λ(T : Type) → { a : Bool, b : T }
+λ(_ : Type) → { a : Bool, b : _ }

@@ -1,1 +1,1 @@
-Type → Type
+∀(_b0 : Type) → Type

@@ -1,3 +1,5 @@
-  λ(T : Type)
-→ λ(f : ∀(list : Type) → (T → list → list) → list → list)
-→ f (List T) (λ(a : T) → λ(`as` : List T) → [ a ] # `as`) ([] : List T)
+λ(_ : Type) →
+  let _ = List _
+
+  in  λ(_ : Type → (_@2 → _@1 → _@2) → _@1 → _@2) →
+        _ _@1 (λ(_ : _@2) → λ(_ : _@2) → [ _@1 ] # _) ([] : _@1)

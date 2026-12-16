@@ -1,1 +1,1 @@
-λ(containing: Text) → Text/show "text ${containing} interpolation"
+λ(_ : Text) → Text/show "text ${_} interpolation"

@@ -1,1 +1,1 @@
-Integer → Integer
+∀(_b0 : Integer) → Integer

@@ -1,7 +1,7 @@
 --| `add m n` computes `m + n`.
 let Integer/subtract =
         missing
-          sha256:a34d36272fa8ae4f1ec8b56222fe8dc8a2ec55ec6538b840de0cbe207b006fda
+          sha256:b1c196d45a29506e0aaf186d79166f332a8d8611034b4c2c7e0b6ac60ad09398
       ? ./subtract.dhall
 
 let add

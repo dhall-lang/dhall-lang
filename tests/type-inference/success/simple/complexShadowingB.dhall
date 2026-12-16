@@ -1,1 +1,1 @@
-∀(x : Bool) → ∀(x : Natural) → Natural
+∀(_b0 : Bool) → ∀(_b1 : Natural) → Natural

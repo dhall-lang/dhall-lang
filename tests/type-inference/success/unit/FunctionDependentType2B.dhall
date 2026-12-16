@@ -1,1 +1,1 @@
-∀(x : Bool) → Kind
+∀(_b0 : Bool) → Kind

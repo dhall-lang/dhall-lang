@@ -13,12 +13,12 @@ in  JSON.render (JSON.number -1.5e-10)
 -}
 let JSON =
         missing
-          sha256:40edbc9371979426df63e064333b02689b969c4cfbbccfa481216d2d1a6e9759
+          sha256:544f20babf13e97f32a864308a2dd226abde641b339c9d5d4cc9946be0475e49
       ? ./Type.dhall
 
 let double =
         missing
-          sha256:e70162c73c4978ad0d0d99505f61c7d990f3abadfcc08b34388b29c0934a7a32
+          sha256:61d61f4c10bcdd74ab19eedfa09785608390ae8aab16a6e02d7742c66ced35b1
       ? ./double.dhall
 
 let number

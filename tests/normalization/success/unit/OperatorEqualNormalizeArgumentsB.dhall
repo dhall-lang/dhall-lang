@@ -1,1 +1,1 @@
-λ(x : Bool) → λ(y : Bool) → x == y
+λ(_ : Bool) → λ(_ : Bool) → _@1 == _

@@ -1,1 +1,1 @@
-λ(replacement : Text) → λ(haystack : Text) → haystack
+λ(_ : Text) → λ(_ : Text) → _

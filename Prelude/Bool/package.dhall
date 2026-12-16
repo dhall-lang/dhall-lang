@@ -1,37 +1,37 @@
 { and =
       missing
-        sha256:0b2114fa33cd76652e4360f012bc082718944fe4c5b28c975483178f8d9b0a6d
+        sha256:39c1f375a7dc0638ad3f27770b920be6a0c04fb6ce7614b853878ec989585c31
     ? ./and.dhall
 , build =
       missing
-        sha256:add7cb9acacac705410088d876a7e4488e046a7aded304f06c51accffd7f1b7b
+        sha256:ef3f21671d7ffd29a54f0ed2f04b9e4dff1d345446bd5fecfb5a42ad844ec6a4
     ? ./build.dhall
 , equal =
       missing
-        sha256:f0dc047ca14644c2a979bb126f2a3c6659ec770c66bd7beb70ae4a9d05815709
+        sha256:5ab17605353b26812dafcb81edc00c55d596969321166f3bd14aa3b9a26fdf36
     ? ./equal.dhall
 , even =
       missing
-        sha256:72a05ee550636a3acb768360fa51ba0db0326763e0cf1ceb737f0f3607fc0fe5
+        sha256:eb9431b9c63748cbb7497d4fbc9da39b6457c7a4e6d32fb2c9e9b26247cf66c3
     ? ./even.dhall
 , fold =
       missing
-        sha256:39f60baf3950268c2e849e91dc6279ee41cd6b81892d54020d4fcd2ce30a96ae
+        sha256:1908048c4a206735c3378746a822223b77d44d10abab1e32d6bc671e0797392c
     ? ./fold.dhall
 , not =
       missing
-        sha256:723df402df24377d8a853afed08d9d69a0a6d86e2e5b2bac8960b0d4756c7dc4
+        sha256:f6f01e27ea5ff03c231b75dffff1eefb6d2f7f2933661df89783a6fb6d8ecad9
     ? ./not.dhall
 , odd =
       missing
-        sha256:6360fca3a745de32bd186cc7b71487a6398cd47d5119064eae491872c41d1999
+        sha256:a57618fa01be8c0800ce36db1c5bd047fedf3c15e1e8124b7fbe2bef4094b04c
     ? ./odd.dhall
 , or =
       missing
-        sha256:5c50738e84e1c4fed8343ebd57608500e1b61ac1f502aa52d6d6edb5c20b99e4
+        sha256:929dfb4780cabd51faf8768e989036e946131c2ea8e7ca3cb6e3d25fcb04bd19
     ? ./or.dhall
 , show =
       missing
-        sha256:f85f6d2d921c37a2122cb2e2f8a0170e305b699debd0e6df5ef3370d806b5f61
+        sha256:b1d548a35a0f6394fb39401a69407f084f624e81fd7c384056ab093565c08e36
     ? ./show.dhall
 }

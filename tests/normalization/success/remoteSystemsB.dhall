@@ -1,166 +1,107 @@
-  λ ( xs
-    : List
-      { cores :
-          Natural
-      , host :
-          Text
-      , key :
-          Text
-      , mandatoryFeatures :
-          List Text
-      , platforms :
-          List Text
-      , speedFactor :
-          Natural
-      , supportedFeatures :
-          List Text
-      , user :
-          Optional Text
+let _ = List Text
+
+let _ = Optional Text
+
+let _ =
+      { cores : Natural
+      , host : Text
+      , key : Text
+      , mandatoryFeatures : _@1
+      , platforms : _@1
+      , speedFactor : Natural
+      , supportedFeatures : _@1
+      , user : _
       }
-    )
-→ List/fold
-  { cores :
-      Natural
-  , host :
-      Text
-  , key :
-      Text
-  , mandatoryFeatures :
-      List Text
-  , platforms :
-      List Text
-  , speedFactor :
-      Natural
-  , supportedFeatures :
-      List Text
-  , user :
-      Optional Text
-  }
-  xs
-  Text
-  (   λ ( x
-        : { cores :
-              Natural
-          , host :
-              Text
-          , key :
-              Text
-          , mandatoryFeatures :
-              List Text
-          , platforms :
-              List Text
-          , speedFactor :
-              Natural
-          , supportedFeatures :
-              List Text
-          , user :
-              Optional Text
-          }
+
+let _ = λ(_ : Text) → _
+
+let _ = { Empty = "", NonEmpty = _ }
+
+let _ = List/fold Text
+
+let _ = < Empty | NonEmpty : Text >
+
+let _ = _.NonEmpty
+
+in  λ(_ : List _@5) →
+      List/fold
+        _@6
+        _
+        Text
+        ( λ(_ : _@6) →
+          λ(_ : Text) →
+            ''
+            ${merge
+                { None = _@1.host, Some = λ(_ : Text) → "${_}@${_@2.host}" }
+                _@1.user} ${merge
+                              _@6
+                              ( _@5
+                                  _@1.platforms
+                                  _@4
+                                  ( λ(_ : Text) →
+                                    λ(_ : _@5) →
+                                      merge
+                                        { Empty = _@5 _@1
+                                        , NonEmpty =
+                                            λ(_ : Text) → _@6 "${_@2},${_}"
+                                        }
+                                        _
+                                  )
+                                  _@4.Empty
+                              )} ${_@1.key} ${Integer/show
+                                                ( Natural/toInteger _@1.cores
+                                                )} ${Integer/show
+                                                       ( Natural/toInteger
+                                                           _@1.speedFactor
+                                                       )} ${merge
+                                                              _@6
+                                                              ( _@5
+                                                                  _@1.supportedFeatures
+                                                                  _@4
+                                                                  ( λ ( _
+                                                                      : Text
+                                                                      ) →
+                                                                    λ(_ : _@5) →
+                                                                      merge
+                                                                        { Empty =
+                                                                            _@5
+                                                                              _@1
+                                                                        , NonEmpty =
+                                                                            λ ( _
+                                                                              : Text
+                                                                              ) →
+                                                                              _@6
+                                                                                "${_@2},${_}"
+                                                                        }
+                                                                        _
+                                                                  )
+                                                                  _@4.Empty
+                                                              )} ${merge
+                                                                     _@6
+                                                                     ( _@5
+                                                                         _@1.mandatoryFeatures
+                                                                         _@4
+                                                                         ( λ ( _
+                                                                             : Text
+                                                                             ) →
+                                                                           λ ( _
+                                                                             : _@5
+                                                                             ) →
+                                                                             merge
+                                                                               { Empty =
+                                                                                   _@5
+                                                                                     _@1
+                                                                               , NonEmpty =
+                                                                                   λ ( _
+                                                                                     : Text
+                                                                                     ) →
+                                                                                     _@6
+                                                                                       "${_@2},${_}"
+                                                                               }
+                                                                               _
+                                                                         )
+                                                                         _@4.Empty
+                                                                     )}
+            ${_}''
         )
-    → λ(y : Text)
-    →     ''
-          ${merge
-            { None = x.host, Some = λ(user : Text) → "${user}@${x.host}" }
-            x.user} ${merge
-                      { Empty = "", NonEmpty = λ(result : Text) → result }
-                      ( List/fold
-                        Text
-                        x.platforms
-                        < Empty | NonEmpty : Text >
-                        (   λ(element : Text)
-                          → λ(status : < Empty | NonEmpty : Text >)
-                          → merge
-                            { Empty =
-                                < Empty | NonEmpty : Text >.NonEmpty element
-                            , NonEmpty =
-                                  λ(result : Text)
-                                → < Empty | NonEmpty : Text >.NonEmpty
-                                  ("${element},${result}")
-                            }
-                            status
-                        )
-                        < Empty | NonEmpty : Text >.Empty
-                      )} ${x.key} ${Integer/show
-                                    ( Natural/toInteger x.cores
-                                    )} ${Integer/show
-                                         ( Natural/toInteger x.speedFactor
-                                         )} ${merge
-                                              { Empty =
-                                                  ""
-                                              , NonEmpty =
-                                                  λ(result : Text) → result
-                                              }
-                                              ( List/fold
-                                                Text
-                                                x.supportedFeatures
-                                                < Empty | NonEmpty : Text >
-                                                (   λ(element : Text)
-                                                  → λ ( status
-                                                      : < Empty
-                                                        | NonEmpty :
-                                                            Text
-                                                        >
-                                                      )
-                                                  → merge
-                                                    { Empty =
-                                                        < Empty
-                                                        | NonEmpty :
-                                                            Text
-                                                        >.NonEmpty
-                                                        element
-                                                    , NonEmpty =
-                                                          λ(result : Text)
-                                                        → < Empty
-                                                          | NonEmpty :
-                                                              Text
-                                                          >.NonEmpty
-                                                          "${element},${result}"
-                                                    }
-                                                    status
-                                                )
-                                                < Empty
-                                                | NonEmpty :
-                                                    Text
-                                                >.Empty
-                                              )} ${merge
-                                                   { Empty =
-                                                       ""
-                                                   , NonEmpty =
-                                                       λ(result : Text) → result
-                                                   }
-                                                   ( List/fold
-                                                     Text
-                                                     x.mandatoryFeatures
-                                                     < Empty | NonEmpty : Text >
-                                                     (   λ(element : Text)
-                                                       → λ ( status
-                                                           : < Empty
-                                                             | NonEmpty :
-                                                                 Text
-                                                             >
-                                                           )
-                                                       → merge
-                                                         { Empty =
-                                                             < Empty
-                                                             | NonEmpty :
-                                                                 Text
-                                                             >.NonEmpty
-                                                             element
-                                                         , NonEmpty =
-                                                               λ(result : Text)
-                                                             → < Empty
-                                                               | NonEmpty :
-                                                                   Text
-                                                               >.NonEmpty
-                                                               "${element},${result}"
-                                                         }
-                                                         status
-                                                     )
-                                                     < Empty
-                                                     | NonEmpty :
-                                                         Text
-                                                     >.Empty
-                                                   )}
-          ${y}''
-  )
-  ""
+        ""

@@ -1,1 +1,1 @@
-∀(a : Type) → ∀(xss : List (List a)) → List a
+∀(_b0 : Type) → ∀(_b1 : List (List _b0)) → List _b0

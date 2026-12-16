@@ -1,4 +1,4 @@
-  λ(a : { x : Natural })
-→ λ(b : { y : Natural })
-→ λ(c : { z : Natural })
-→ { k = a ∧ b ∧ c }
+λ(_ : { x : Natural }) →
+λ(_ : { y : Natural }) →
+λ(_ : { z : Natural }) →
+  { k = _@2 ∧ _@1 ∧ _ }

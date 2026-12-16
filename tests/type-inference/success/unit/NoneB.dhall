@@ -1,1 +1,1 @@
-∀(A : Type) → Optional A
+∀(_b0 : Type) → Optional _b0

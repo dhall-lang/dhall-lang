@@ -1,2 +1,2 @@
-  λ(old : { a : Natural })
-→ { z = [ { b = "Hello", c = [ old.a ] }, { b = "Bye", c = [ old.a ] } ] }
+λ(_ : { a : Natural }) →
+  { z = [ { b = "Hello", c = [ _.a ] }, { b = "Bye", c = [ _.a ] } ] }

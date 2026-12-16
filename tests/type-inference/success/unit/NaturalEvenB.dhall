@@ -1,1 +1,1 @@
-Natural → Bool
+∀(_b0 : Natural) → Bool

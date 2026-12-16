@@ -1,1 +1,1 @@
-λ(x : Text) → "${x}hai"
+λ(_ : Text) → "${_}hai"

@@ -24,23 +24,28 @@ Equivalence is a relationship between two expression of the form:
 equivalent :: Expression -> Expression -> Bool
 ```
 
-Two expressions are equivalent if they are identical after β-normalization,
-α-normalization, and binary encoding:
+Two expressions are equivalent if their NFLBs encode to the same bytes.
+`⇝` already includes the final α-normalization, so the encoded terms are
+`l₁` and `r₁` themselves:
 
 
-    l₀ ⇥ l₁   l₁ ↦ x   encode(x) = b   r₀ ⇥ r₁   r₁ ↦ y   encode(y) = b
-    ───────────────────────────────────────────────────────────────────
+    l₀ ⇝ l₁   encode(l₁) = b   r₀ ⇝ r₁   encode(r₁) = b
+    ───────────────────────────────────────────────────
     l₀ ≡ r₀
 
 
-```haskell
-equivalent l₀ r₀ = encode x == encode y
-  where
-    l₁ = betaNormalize l₀
-    r₁ = betaNormalize r₀
+Unfolding an NFLB and running `⇥` recovers the α-normal form of the
+β-normal form, so this is the same relation as comparing encoded αβ-normal
+forms. The bytes that are hashed and cached are the bytes of `⇝`.
 
-    x = alphaNormalize l₁
-    y = alphaNormalize r₁
+```haskell
+equivalent l₀ r₀ = encode l₁ == encode r₁
+  where
+    -- Unfolding `⇝` and running `⇥` recovers α(β), so this `Bool` matches
+    -- the judgment. The hashed bytes are `encode` of `⇝`, specified above.
+    -- This illustration decides the `Bool` from the αβ-normal form.
+    l₁ = alphaNormalize (betaNormalize l₀)
+    r₁ = alphaNormalize (betaNormalize r₀)
 ```
 
 Note that this definition of equivalence does not include η-equivalence, so

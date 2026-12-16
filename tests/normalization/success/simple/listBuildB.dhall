@@ -1,7 +1,6 @@
-{ example0 =
-    [ True, False ]
-, example1 =
-    [ True, False ]
-, example2 =
-    λ(id : ∀(a : Type) → a → a) → id (List Bool) [ True, False ]
-}
+let _ = [ True, False ]
+
+in  { example0 = _
+    , example1 = _
+    , example2 = λ(_ : Type → _ → _@1) → _ (List Bool) _@1
+    }

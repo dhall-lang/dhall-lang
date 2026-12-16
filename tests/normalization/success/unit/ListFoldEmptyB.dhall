@@ -1,1 +1,1 @@
-λ(T : Type) → λ(f : T → Bool → Bool) → True
+λ(_ : Type) → λ(_ : _ → Bool → Bool) → True

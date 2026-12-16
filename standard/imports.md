@@ -852,7 +852,7 @@ An implementation MUST attempt to cache imports protected with an integrity
 check using the hash as the lookup key.  An implementation that caches imports
 in this way so MUST:
 
-* Cache the fully resolved, αβ-normalized expression, and encoded expression
+* Cache the fully resolved `⇝` normal form, and its encoded expression
 * Store the cached expression in `"${XDG_CACHE_HOME}/dhall/1220${base16Hash}"` if
   the `$XDG_CACHE_HOME` environment variable is defined and the path is readable
   and writeable
@@ -880,9 +880,9 @@ expression protected by a semantic integrity check:
 * Otherwise, import the expression as normal
 
 Hash verification and the semantic-cache bytes are always the encoded
-αβ-normal form of the import.  The miss-path judgments below substitute the
+`⇝` normal form of the import.  The miss-path judgments below substitute the
 pre-normalization `e₁`.  Implementations MAY instead substitute the
-αβ-normal form (`e₃`) so that a cache miss and a cache hit of the same
+`⇝` normal form (`e₃`) so that a cache miss and a cache hit of the same
 hashed import produce the same abstract syntax tree.  Both choices are
 β-equivalent.
 
@@ -919,8 +919,7 @@ Or in judgment form:
 
     (Δ, here) × Γ₀ ⊢ import₀ ⇒ e₁ ⊢ Γ₁
     ε ⊢ e₁ : T
-    e₁ ⇥ e₂
-    e₂ ↦ e₃
+    e₁ ⇝ e₃
     encode(e₃) = binary
     sha256(binary) = byteHash
     base16Encode(byteHash) = base16Hash  ; Verify the hash
@@ -930,8 +929,7 @@ Or in judgment form:
 
     (Δ, here) × Γ₀ ⊢ import₀ ⇒ e₁ ⊢ Γ₁
     ε ⊢ e₁ : T
-    e₁ ⇥ e₂
-    e₂ ↦ e₃
+    e₁ ⇝ e₃
     encode(e₃) = binary
     sha256(binary) = byteHash
     base16Encode(byteHash) = base16Hash  ; Verify the hash
@@ -941,8 +939,7 @@ Or in judgment form:
 
     (Δ, here) × Γ₀ ⊢ import₀ ⇒ e₁ ⊢ Γ₁
     ε ⊢ e₁ : T
-    e₁ ⇥ e₂
-    e₂ ↦ e₃
+    e₁ ⇝ e₃
     encode(e₃) = binary
     sha256(binary) = byteHash
     base16Encode(byteHash) = base16Hash  ; Verify the hash
@@ -952,8 +949,7 @@ Or in judgment form:
 
     (Δ, here) × Γ₀ ⊢ import₀ ⇒ e₁ ⊢ Γ₁
     ε ⊢ e₁ : T
-    e₁ ⇥ e₂
-    e₂ ↦ e₃
+    e₁ ⇝ e₃
     encode(e₃) = binary
     sha256(binary) = byteHash
     base16Encode(byteHash) = base16Hash                  ; Verify the hash

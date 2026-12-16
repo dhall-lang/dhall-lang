@@ -1,12 +1,12 @@
 --| `greaterThan` checks if one Integer is greater than another.
 let Bool/not =
         missing
-          sha256:723df402df24377d8a853afed08d9d69a0a6d86e2e5b2bac8960b0d4756c7dc4
+          sha256:f6f01e27ea5ff03c231b75dffff1eefb6d2f7f2933661df89783a6fb6d8ecad9
       ? ../Bool/not.dhall
 
 let lessThanEqual =
         missing
-          sha256:e3cca9f3942f81fa78a2bea23c0c24519c67cfe438116c38e797e12dcd26f6bc
+          sha256:6684bfbb92e274523f24b8e86e948d67314c68ac377de72ed3b69c4edd7f6781
       ? ./lessThanEqual.dhall
 
 let greaterThan

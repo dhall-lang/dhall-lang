@@ -1,1 +1,1 @@
-λ(x : Natural) → Natural/fold x Natural (λ(x : Natural) → x + 1) 0
+λ(_ : Natural) → Natural/fold _ Natural (λ(_ : Natural) → _ + 1) 0

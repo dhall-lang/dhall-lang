@@ -1,2 +1,1 @@
-λ(replacement : Text) →
-  Text/replace "" replacement
+λ(_ : Text) → Text/replace "" _

@@ -1,7 +1,7 @@
 --| Transform a list by applying a function to each element with its index
 let List/map =
         missing
-          sha256:dd845ffb4568d40327f2a817eb42d1c6138b929ca758d50bc33112ef3c885680
+          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
       ? ./map.dhall
 
 let List/mapWithIndex
@@ -18,12 +18,12 @@ let List/mapWithIndex
 
 let List/empty =
         missing
-          sha256:b2f561f35098c457353723c93a22bd5de28d26ecc5370814bef9dfda421e0147
+          sha256:cc54cd58557b86f25c14d7226e13a85b7d50bb56bc65387e9779ce97bb424c16
       ? ./empty.dhall
 
 let List/replicate =
         missing
-          sha256:d4250b45278f2d692302489ac3e78280acb238d27541c837ce46911ff3baa347
+          sha256:477301f812180384165fe485d26b0ee391ec8592bf14b296e593b2f1e411ebf2
       ? ./replicate.dhall
 
 let example0 =

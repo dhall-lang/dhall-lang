@@ -1,1 +1,1 @@
-λ(x : { a : Bool }) → λ(y : < a >) → merge x y
+λ(_ : { a : Bool }) → λ(_ : < a >) → merge _@1 _

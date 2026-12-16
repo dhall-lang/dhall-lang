@@ -1,1 +1,1 @@
-List Bool → Natural
+∀(_b0 : List Bool) → Natural

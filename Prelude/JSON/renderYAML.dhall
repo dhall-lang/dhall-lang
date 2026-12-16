@@ -10,17 +10,17 @@ For anything more sophisticated you should use `dhall-to-json` or
 -}
 let JSON =
         missing
-          sha256:5dc1135d5481cfd6fde625aaed9fcbdb7aa7c14f2e76726aa5fdef028a5c10f5
+          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
       ? ./core.dhall
 
 let renderAs =
         missing
-          sha256:c23be039c9601a33d6546fd99a8d72bee8dde5f46176d57cc96613b31a3bb471
+          sha256:9090ec1724174e98f1d62f3545afcb39d1c4ae7153685d9b78e3a85526a34849
       ? ./renderAs.dhall
 
 let Format =
         missing
-          sha256:d7936b510cfc091faa994652af0eb5feb889cd44bc989edbe4f1eb8c5623caac
+          sha256:83d95514fe6ec8961be4bd56d33d4f3491c424526e514b545c3eaf6fcbeb1895
       ? ./Format.dhall
 
 let renderYAML

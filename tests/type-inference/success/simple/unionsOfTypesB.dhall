@@ -1,1 +1,1 @@
-< Left : Type → Type | Right : Type >
+< Left : ∀(_b0 : Type) → Type | Right : Type >

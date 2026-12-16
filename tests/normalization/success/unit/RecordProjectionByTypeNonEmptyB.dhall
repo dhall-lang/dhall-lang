@@ -1,1 +1,1 @@
-{ a = 10, b = Some 10 }
+let _ = 10 in { a = _, b = Some _ }

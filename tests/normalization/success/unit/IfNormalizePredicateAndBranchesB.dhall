@@ -1,1 +1,1 @@
-λ(b : Bool) → λ(x : Natural) → λ(y : Natural) → if b then x else y
+λ(_ : Bool) → λ(_ : Natural) → λ(_ : Natural) → if _@2 then _@1 else _

@@ -1,1 +1,1 @@
-∀(a : Type) → List a → List a
+∀(_b0 : Type) → ∀(_b1 : List _b0) → List _b0

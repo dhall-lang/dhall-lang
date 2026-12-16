@@ -1,8 +1,12 @@
-{ example0 : { id : Optional Natural, name : Text }
-, example1 : { id : Optional Natural, name : Text }
-, example2 : { id : Optional Natural, name : Text }
-, example3 : { id : Optional Natural, name : Text }
-, example4 : { id : Optional Natural, name : Text }
-, example5 : { id : Optional Natural, name : Text }
-, example6 : { id : Optional Natural, name : Text }
-}
+let _s2 = Optional Natural
+
+let _s4 = { id : _s2, name : Text }
+
+in  { example0 : _s4
+    , example1 : _s4
+    , example2 : _s4
+    , example3 : _s4
+    , example4 : _s4
+    , example5 : _s4
+    , example6 : _s4
+    }

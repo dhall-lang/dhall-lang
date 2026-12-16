@@ -1,1 +1,1 @@
-∀(a : Type) → ∀(xs : List (Optional a)) → Optional a
+∀(_b0 : Type) → ∀(_b1 : List (Optional _b0)) → Optional _b0

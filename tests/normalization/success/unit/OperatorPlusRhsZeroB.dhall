@@ -1,1 +1,1 @@
-λ(x : Natural) → x
+λ(_ : Natural) → _

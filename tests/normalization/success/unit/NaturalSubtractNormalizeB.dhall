@@ -1,1 +1,1 @@
-λ(x : Natural) → λ(y : Natural) → Natural/subtract x 30
+λ(_ : Natural) → λ(_ : Natural) → Natural/subtract _@1 30

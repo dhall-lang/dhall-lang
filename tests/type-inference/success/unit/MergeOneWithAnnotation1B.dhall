@@ -1,1 +1,1 @@
-∀(y : Bool) → Bool
+∀(_b0 : Bool) → Bool

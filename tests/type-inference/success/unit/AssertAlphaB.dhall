@@ -1,1 +1,1 @@
-(λ(x : Bool) → x) ≡ (λ(y : Bool) → y)
+(λ(_b0 : Bool) → _b0) ≡ (λ(_b0 : Bool) → _b0)

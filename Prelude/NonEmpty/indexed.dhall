@@ -1,12 +1,12 @@
 --| Tag each element of the `NonEmpty` list with its index
 let NonEmpty =
         missing
-          sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
+          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
       ? ./Type.dhall
 
 let List/map =
         missing
-          sha256:dd845ffb4568d40327f2a817eb42d1c6138b929ca758d50bc33112ef3c885680
+          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
       ? ../List/map.dhall
 
 let indexed

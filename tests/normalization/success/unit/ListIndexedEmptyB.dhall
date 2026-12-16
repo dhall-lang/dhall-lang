@@ -1,1 +1,1 @@
-λ(T : Type) → [] : List { index : Natural, value : T }
+λ(_ : Type) → [] : List { index : Natural, value : _ }

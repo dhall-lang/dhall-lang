@@ -1,1 +1,1 @@
-∀(xs : List Natural) → Natural
+∀(_b0 : List Natural) → Natural

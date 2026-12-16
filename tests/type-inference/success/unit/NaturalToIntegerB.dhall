@@ -1,1 +1,1 @@
-Natural → Integer
+∀(_b0 : Natural) → Integer

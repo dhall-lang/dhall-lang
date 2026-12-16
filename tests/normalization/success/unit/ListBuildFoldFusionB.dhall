@@ -1,8 +1,5 @@
-  λ(T : Type)
-→ λ(x : List T)
-→ List/fold
-    T
-    x
-    (List T)
-    (λ(a : T) → λ(`as` : List T) → [ a ] # `as`)
-    ([] : List T)
+λ(_ : Type) →
+  let _ = List _
+
+  in  λ(_ : _) →
+        List/fold _@2 _ _@1 (λ(_ : _@2) → λ(_ : _@2) → [ _@1 ] # _) ([] : _@1)

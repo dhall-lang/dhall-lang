@@ -1,12 +1,12 @@
 --| Prepare a union value for JSON- or YAML-encoding with the inline layout
 let Nesting =
         missing
-          sha256:6284802edd41d5d725aa1ec7687e614e21ad1be7e14dd10996bfa9625105c335
+          sha256:484c35116d6ecf8d41342221db598891fed0cbafd5e9521d993de002bf2852aa
       ? ./Nesting.dhall
 
 let Tagged =
         missing
-          sha256:21feca7d2b23f210d0696131d792e18a7d24fdcc85d41a49ba85b98670eba194
+          sha256:a3cc4a65e83f83c6e5fcb664fbc4fc84a99cab6f3d9a7ab26b0dee6002cd6631
       ? ./Tagged.dhall
 
 let tagInline

@@ -1,1 +1,1 @@
-∀(nil : Natural) → Natural
+∀(_b0 : Natural) → Natural

@@ -1,7 +1,7 @@
 --| `equal` checks if two Integers are equal.
 let Natural/equal =
         missing
-          sha256:7f108edfa35ddc7cebafb24dc073478e93a802e13b5bc3fd22f4768c9b066e60
+          sha256:07ab549c421e5615c72ae9670c3f26f68707177edc16d9aac51827814f118a0e
       ? ../Natural/equal.dhall
 
 let equal

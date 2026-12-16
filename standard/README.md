@@ -57,6 +57,7 @@ However, you can freely simplify things when actually implementing Dhall.
 * [Substitution](#substitution)
 * [α-normalization](#α-normalization)
 * [β-normalization](#β-normalization)
+* [NFLB normalization](#nflb-normalization)
 * [Equivalence](#equivalence)
 * [Function check](#function-check)
 * [Type inference](#type-inference)
@@ -336,6 +337,21 @@ given Dhall expression.
 You can find the details of this judgment in the following separate document:
 
 * [β-normalization](./beta-normalization.md)
+
+
+## NFLB normalization
+
+NFLB normalization chooses the stored representative of a β-equivalence
+class. β-normalization still substitutes every `let`. The stored, hashed,
+and cached term is the NFLB.
+
+NFLB normalization has the form:
+
+    t₀ ⇝ t₁
+
+You can find the details of this judgment in the following separate document:
+
+* [NFLB normalization](./nflb-normalization.md)
 
 
 ## Equivalence

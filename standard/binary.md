@@ -170,17 +170,18 @@ encode :: Expression -> Term
 ```
 
 The encoding logic includes several optimizations for more compactly encoding
-expressions that are fully resolved and αβ-normalized because expressions are
-fully interpreted before they are hashed or cached.  For example, the encoding
-uses labels less than 24 for language features that survive both import resolution
-and normalization (such as a function type) since those labels fit in one byte.
-Language features that don't survive full interpretation (such as a `let`
-expression or an import) use labels of 24 or above.  Similarly, the encoding using
-a more compact representation for variables named `_` because no other variable
-names remain after α-normalization.
+expressions that are fully resolved and in `⇝` normal form, because that is
+the term that is hashed or cached.  For example, the encoding uses labels
+less than 24 for language features that survive both import resolution and
+normalization (such as a function type) since those labels fit in one byte.
+Imports do not survive interpretation and use labels of 24 or above.  A
+`let` uses label 25.  `⇝` keeps the `let`s selected by `▹` and `◃`, so those
+`let`s are part of the hashed term.  The encoding uses a more compact
+representation for variables named `_` because no other variable names remain
+after the final α-normalization inside `⇝`.
 
 Do not construe these optimizations to mean that you need to resolve imports
-or αβ-normalize expressions.  You may encode or decode expressions that have
+or normalize expressions to `⇝`.  You may encode or decode expressions that have
 not been resolved in any way.
 
 ### Variables

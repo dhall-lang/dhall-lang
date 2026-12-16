@@ -1,1 +1,1 @@
-λ(x : Natural) → λ(x : Bool) → x@1
+λ(_ : Natural) → λ(_ : Bool) → _@1

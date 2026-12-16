@@ -1,1 +1,1 @@
-{ a : Natural → Natural }
+{ a : ∀(_b0 : Natural) → Natural }

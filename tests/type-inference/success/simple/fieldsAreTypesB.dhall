@@ -1,1 +1,1 @@
-{ x : Type, y : Type, z : Type → Type }
+{ x : Type, y : Type, z : ∀(_b0 : Type) → Type }

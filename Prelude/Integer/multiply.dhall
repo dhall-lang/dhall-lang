@@ -1,7 +1,7 @@
 --| `multiply m n` computes `m * n`.
 let nonPositive =
         missing
-          sha256:e00a852eed5b84ff60487097d8aadce53c9e5301f53ff4954044bd68949fac3b
+          sha256:c410b952a3126497719475222b5a51b92f319df706210d79e16a8b16eb188f25
       ? ./nonPositive.dhall
 
 let multiplyNonNegative =

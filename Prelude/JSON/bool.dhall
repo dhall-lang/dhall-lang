@@ -13,7 +13,7 @@ in  JSON.render (JSON.bool False)
 -}
 let JSON =
         missing
-          sha256:40edbc9371979426df63e064333b02689b969c4cfbbccfa481216d2d1a6e9759
+          sha256:544f20babf13e97f32a864308a2dd226abde641b339c9d5d4cc9946be0475e49
       ? ./Type.dhall
 
 let bool

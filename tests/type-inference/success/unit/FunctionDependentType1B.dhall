@@ -1,1 +1,1 @@
-∀(x : Bool) → Type
+∀(_b0 : Bool) → Type

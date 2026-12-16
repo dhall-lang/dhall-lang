@@ -1,17 +1,17 @@
 --| This renders JSON on a single line
 let JSON =
         missing
-          sha256:5dc1135d5481cfd6fde625aaed9fcbdb7aa7c14f2e76726aa5fdef028a5c10f5
+          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
       ? ./core.dhall
 
 let Text/concatMapSep =
         missing
-          sha256:c272aca80a607bc5963d1fcb38819e7e0d3e72ac4d02b1183b1afb6a91340840
+          sha256:45bc86bfcabf7c2c9046e811bb3658786022206d53d7923202732c3ff659a171
       ? ../Text/concatMapSep
 
 let renderInteger =
         missing
-          sha256:15b8d2ae46d5002832741927af787761df49798c911e2bf85db7a7b9cb5c078c
+          sha256:c1952a5bb7bfab60cbab2130327823aa1b00b60ddc617714ebc1da9c583bd0ab
       ? ./renderInteger.dhall
 
 let renderCompact

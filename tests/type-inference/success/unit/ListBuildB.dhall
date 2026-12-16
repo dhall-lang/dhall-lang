@@ -1,3 +1,8 @@
-  ∀(a : Type)
-→ (∀(list : Type) → ∀(cons : a → list → list) → ∀(nil : list) → list)
-→ List a
+∀(_b0 : Type) →
+∀ ( _b6
+  : ∀(_b1 : Type) →
+    ∀(_b4 : ∀(_b2 : _b0) → ∀(_b3 : _b1) → _b1) →
+    ∀(_b3 : _b1) →
+      _b1
+  ) →
+  List _b0

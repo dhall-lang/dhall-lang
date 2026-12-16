@@ -1,1 +1,1 @@
-Double → Text
+∀(_b0 : Double) → Text

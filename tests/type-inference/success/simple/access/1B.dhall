@@ -1,1 +1,1 @@
-∀(Foo : Text) → < Bar : Natural | Foo : Text >
+∀(_b0 : Text) → < Bar : Natural | Foo : Text >

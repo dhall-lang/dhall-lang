@@ -1,1 +1,1 @@
-λ(x : Text) → λ(y : Text) → Text/replace "a" "-${x}-" "_a_${y}_a_"
+λ(_ : Text) → λ(_ : Text) → Text/replace "a" "-${_@1}-" "_a_${_}_a_"

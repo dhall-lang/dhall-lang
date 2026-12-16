@@ -1,1 +1,1 @@
-Integer → Text
+∀(_b0 : Integer) → Text

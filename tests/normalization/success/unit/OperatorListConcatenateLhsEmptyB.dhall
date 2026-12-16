@@ -1,1 +1,1 @@
-λ(T : Type) → λ(x : List T) → x
+λ(_ : Type) → λ(_ : List _) → _

@@ -1,1 +1,1 @@
-{ x = { y = { z = True } } }
+{ x.y.z = True }

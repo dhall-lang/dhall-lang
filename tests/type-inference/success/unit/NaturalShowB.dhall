@@ -1,1 +1,1 @@
-Natural → Text
+∀(_b0 : Natural) → Text

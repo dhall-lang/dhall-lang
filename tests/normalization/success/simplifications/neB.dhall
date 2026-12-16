@@ -1,7 +1,4 @@
-{ example0 =
-    λ(x : Bool) → x
-, example1 =
-    λ(x : Bool) → x
-, example2 =
-    λ(x : Bool) → False
+{ example0 = λ(_ : Bool) → _
+, example1 = λ(_ : Bool) → _
+, example2 = λ(_ : Bool) → False
 }

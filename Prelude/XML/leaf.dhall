@@ -11,12 +11,12 @@ in  XML.render (XML.leaf { name = "foobar", attributes = XML.emptyAttributes })
 -}
 let XML =
         missing
-          sha256:ab91a0edaf0513e0083b1dfae5efa160adc99b0e589775a4a699ab77cce528a9
+          sha256:31e089a08da3bd3e37f0829b0a083918a6dc4abe9dd7593a4e361c2caf0f0b7c
       ? ./Type.dhall
 
 let element =
         missing
-          sha256:79266d604e147caf37e985581523b684f7bac66de0c93dd828841df3dfc445f9
+          sha256:3cde6b1fbbabdebc6cb7647516c80e283f2e28f456db7a22000d66a5eadd24dd
       ? ./element.dhall
 
 let leaf
