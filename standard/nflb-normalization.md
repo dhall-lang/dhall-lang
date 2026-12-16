@@ -95,10 +95,13 @@ each application of the named function.
 `‖t‖` is the ink of `t`. A variable costs 1. A nullary constructor (`Type`,
 `Bool`, `Natural`, and the other builtin constants) costs 1. A `Bool`
 literal costs 2. A `Natural` or `Integer` literal whose payload is `v` costs
-`1 + max(1, ⌈log₂(1 + |v|)⌉)`. A `Text` literal costs 1 plus its character
-length, and a `Bytes` literal costs 1 plus its byte length, counting
-interpolated chunks as constructors around those lengths. Every other
-constructor costs 1 plus the ink of its rendered children.
+`1 + max(1, ⌈log₂(1 + |v|)⌉)`. A `Double` literal costs 4. A `Date`, `Time`,
+or `TimeZone` literal costs 1. A chunk-free `Text` literal costs 1 plus its
+character length. A `Text` literal with interpolations costs 1, plus the
+character length of every literal chunk, plus the ink of each interpolated
+expression, with no extra node per chunk. A `Bytes` literal costs 1 plus
+its byte length. Every other constructor costs 1 plus the ink of its
+rendered children.
 
 
     ──────────
@@ -109,8 +112,12 @@ constructor costs 1 plus the ink of its rendered children.
     ‖φ‖ = 1
 
 
-    ────────────────────────────────────────────────────  ; v a numeric payload
+    ────────────────────────────────────────────────────  ; v a Natural or Integer
     ‖v‖ = 1 + max(1, ⌈log₂(1 + |v|)⌉)
+
+
+    ──────────────
+    ‖Double‖ = 4
 
 
     ‖tᵢ‖ = nᵢ
@@ -129,7 +136,9 @@ constructor costs 1 plus the ink of its rendered children.
 
 
 For a `Bool` literal the numeric-payload formula also gives 2, since the
-payload is 0 or 1.
+payload is 0 or 1. A `Double` has no integer payload; its ink is the
+constant 4, not the length of a rendering. `Date`, `Time`, and `TimeZone`
+literals are childless constructors and cost 1.
 
 ## Nominal subterms and multiplicity
 
@@ -197,7 +206,9 @@ it is the root: `#(t, t) = 1`, and the inequality below fails for `m = 1`.
 Let-bound variables do not pull scope inward. `x` in `scope(u) = x` means
 the body of that binder. Every occurrence of `u` lies under every binder in
 `FV(u)`, and those binders are nested, so the innermost one exists and
-covers every occurrence.
+covers every occurrence. A variable that no binder in `t` binds is not a
+binder identity and is not a member of `FV(u)`. A duplicated subterm that
+mentions only such variables is bound at the root.
 
 
     FV(u) = ∅

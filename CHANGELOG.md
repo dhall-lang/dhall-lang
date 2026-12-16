@@ -17,6 +17,9 @@ Breaking changes:
   and running `⇥` recovers the α-normal form of the β-normal form.
   `let` label 25 is unchanged. See
   [nflb-normalization.md](standard/nflb-normalization.md).
+  A `Double` literal costs 4. `Date`, `Time`, and `TimeZone` literals cost
+  1. Interpolated `Text` adds the ink of each expression and no extra node
+  per chunk. A variable free in the whole term is not a binder for scope.
 
   The unreleased `v23.2.0` notes below are included in this version. No
   `v23.2.0` release was cut.
