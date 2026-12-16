@@ -1,23 +1,19 @@
 --| `lessThanEqual` checks if one Integer is less than or equal to another.
 let Natural/greaterThanEqual =
-        missing
-          sha256:caed6342ed5d2cc5beaaafac9a323f66c0e48f1baf0c3b60859b0fd6a8ff2824
-      ? ../Natural/greaterThanEqual.dhall
+      ../Natural/greaterThanEqual.dhall
+        sha256:30ebfab0febd7aa0ccccfdf3dc36ee6d50f0117f35dd4a9b034750b7e885a1a4
 
 let Natural/lessThanEqual =
-        missing
-          sha256:fd4a84e0342ea6c77a7d7c6cb5501628f642fc84e86b7311953b3ac8a990bda9
-      ? ../Natural/lessThanEqual.dhall
+      ../Natural/lessThanEqual.dhall
+        sha256:1a5caa2b80a42b9f58fff58e47ac0d9a9946d0b2d36c54034b8ddfe3cb0f3c99
 
 let nonPositive =
-        missing
-          sha256:c410b952a3126497719475222b5a51b92f319df706210d79e16a8b16eb188f25
-      ? ./nonPositive.dhall
+      ./nonPositive.dhall
+        sha256:e00a852eed5b84ff60487097d8aadce53c9e5301f53ff4954044bd68949fac3b
 
 let nonNegative =
-        missing
-          sha256:0887689762015fe299ffff917ab134e09325b786ce966f70aa3d53d633d5bfcc
-      ? ./nonNegative.dhall
+      ./nonNegative.dhall
+        sha256:b463373f070df6b1c8c7082051e0810fee38b360bab35256187c8c2b6af5c663
 
 let lessThanEqual
     : Integer → Integer → Bool

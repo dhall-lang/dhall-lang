@@ -9,19 +9,16 @@ For anything more sophisticated you should use `dhall-to-json` or
 `dhall-to-yaml`.
 -}
 let JSON =
-        missing
-          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
-      ? ./core.dhall
+      ./core.dhall
+        sha256:cc744c39c2ff17e161b00abd02bad8cec21e96026925d68bb3b97045b8b92741
 
 let renderAs =
-        missing
-          sha256:9090ec1724174e98f1d62f3545afcb39d1c4ae7153685d9b78e3a85526a34849
-      ? ./renderAs.dhall
+      ./renderAs.dhall
+        sha256:b76fcc69fef167e7a1d556b1be1b97deaab3f27b7eec608c1818c36651c51dcb
 
 let Format =
-        missing
-          sha256:83d95514fe6ec8961be4bd56d33d4f3491c424526e514b545c3eaf6fcbeb1895
-      ? ./Format.dhall
+      ./Format.dhall
+        sha256:d7936b510cfc091faa994652af0eb5feb889cd44bc989edbe4f1eb8c5623caac
 
 let renderYAML
     : JSON.Type → Text

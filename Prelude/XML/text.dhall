@@ -15,9 +15,8 @@ in  XML.render
 ```
 -}
 let XML =
-        missing
-          sha256:31e089a08da3bd3e37f0829b0a083918a6dc4abe9dd7593a4e361c2caf0f0b7c
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:ab91a0edaf0513e0083b1dfae5efa160adc99b0e589775a4a699ab77cce528a9
 
 let text
     : Text → XML

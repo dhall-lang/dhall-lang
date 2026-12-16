@@ -1,41 +1,31 @@
 { Type =
-      missing
-        sha256:eb586ac70696cc35c231e291c93017b2420e1fe9ad5a75c98f8eaf4822e62ebc
-    ? ./Type
+    ./Type
+      sha256:210c7a9eba71efbb0f7a66b3dcf8b9d3976ffc2bc0e907aadfb6aa29c333e8ed
 , Entry =
-      missing
-        sha256:02b9a886b0a51a45c2a251cffefadfd1bf85f9394d3118a48504751b77dbd0bd
-    ? ./Entry
+    ./Entry
+      sha256:f334283bdd9cd88e6ea510ca914bc221fc2dab5fb424d24514b2e0df600d5346
 , empty =
-      missing
-        sha256:113e6926e1285371a318ee398ebdda39048622064fe3c8a4f1eae73db69de42b
-    ? ./empty
+    ./empty
+      sha256:4c612558b8bbe8f955550ed3fb295d57b1b864c85cd52615b52d0ee0e9682e52
 , keyText =
-      missing
-        sha256:43072bfdbb045c53f5e07bb6d1ae53bdcf67ea0f37a36849e0fee00a6c111337
-    ? ./keyText
+    ./keyText
+      sha256:f7b6c802ca5764d03d5e9a6e48d9cb167c01392f775d9c2c87b83cdaa60ea0cc
 , keyValue =
-      missing
-        sha256:ad02cdd0b951b7a5fb9f7951947104da8fd74047f6d9ccdd95ca1a295e594cd5
-    ? ./keyValue
+    ./keyValue
+      sha256:a0a97199d280c4cce72ffcbbf93b7ceda0a569cf4d173ac98e0aaaa78034b98c
 , keys =
-      missing
-        sha256:6f80ce049185814caa8cb479568f29fe1b656533d58d2f7015a8b21837742e56
-    ? ./keys
+    ./keys
+      sha256:e23b04b08be15e270a027a6f501e5793fce18f2ed08d5328ea5747475968f6ba
 , map =
-      missing
-        sha256:da064701b34c8779fbe3643237b490f45aca3065a0f5acd934e33f62ebb4fbb2
-    ? ./map
+    ./map
+      sha256:b45b6631af88ec653a4a32106cac858e092ef493d3c1052ea8b64c053d7cffd2
 , mapMaybe =
-      missing
-        sha256:4fe5033c1508d736e5bb77f920f0564c9bc95b4ff5ea13aa8183308605e0c76d
-    ? ./mapMaybe.dhall
+    ./mapMaybe.dhall
+      sha256:3257ff52700679c43fbff82ca9eba0596c05c86beda7888adccefefbbc9a0895
 , unpackOptionals =
-      missing
-        sha256:43206b9b2e68809ed3d66499739739f30d797516487e24d0095fefb0796f2c03
-    ? ./unpackOptionals.dhall
+    ./unpackOptionals.dhall
+      sha256:9a15e910878bdac087e9228c9d1e01bd5807758eba120ab9cafb0501a16c9e7d
 , values =
-      missing
-        sha256:3ad6693d5d5a5eb5cc08a6e7f0534a0f5b4bae6b2e5cfe1592df1eca0c089cad
-    ? ./values
+    ./values
+      sha256:87594f57bb85af47cab12607fe882dca8b85d95eeda1a7b150d9311098c043e2
 }

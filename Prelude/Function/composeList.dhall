@@ -2,14 +2,12 @@
 Composes a list of functions starting from the left.
 -}
 let compose =
-        missing
-          sha256:9ba9ba19effbfb8aeee2e18599bcb27ce247c520b56aff9d289a66f70650f9ea
-      ? ./compose.dhall
+      ./compose.dhall
+        sha256:65ad8bbea530b3d8968785a7cf4a9a7976b67059aa15e3b61fcba600a40ae013
 
 let identity =
-        missing
-          sha256:07b691c560511e119a736d0f7626e380cb2f777cef43bf0dc3fe7e3b192cba90
-      ? ./identity.dhall
+      ./identity.dhall
+        sha256:f78b96792b459cb664f41c6119bd8897dd04353a3343521d436cd82ad71cb4d4
 
 let composeList
     : ∀(a : Type) → List (a → a) → a → a

@@ -4,14 +4,12 @@ Zip two `NonEmpty` lists into a single `NonEmpty`
 The resulting `NonEmpty` will have the length of the shortest of its arguments.
 -}
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let List/zip =
-        missing
-          sha256:208c98c3e32447395f18105601a298b1e509faf9518dca510d2fd1562308c33e
-      ? ../List/zip.dhall
+      ../List/zip.dhall
+        sha256:7598b4c0981afcf3c3e2327d93973f9a3c32308a605aeb54c85009c19a27576f
 
 let zip
     : ∀(a : Type) →

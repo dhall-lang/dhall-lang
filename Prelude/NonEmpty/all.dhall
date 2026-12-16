@@ -3,14 +3,12 @@ Returns `True` if the supplied function returns `True` for all elements in the
 `NonEmpty` list
 -}
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let NonEmpty/toList =
-        missing
-          sha256:50f864f1a9daf6555aa5b3ba6b55331451c175bf8da6f0e69dae8593b056b641
-      ? ./toList.dhall
+      ./toList.dhall
+        sha256:0977fe14b77232a4451dcf409c43df4589c4b3cdde7b613aab8df183be1b53f5
 
 let all
     : ∀(a : Type) → (a → Bool) → NonEmpty a → Bool

@@ -4,9 +4,8 @@ Zip two `List` into a single `List`
 The resulting `List` will have the length of the shortest of its arguments.
 -}
 let List/index =
-        missing
-          sha256:691e32b6173660b0de2e65d9c974d4167961a728460f4922447ab377916765f9
-      ? ./index.dhall
+      ./index.dhall
+        sha256:0683cd59731ee23bdb1c6dd4bc0425d776cc723448591bfa0843b45db1b6f12f
 
 let zip
     : ∀(a : Type) → List a → ∀(b : Type) → List b → List { _1 : a, _2 : b }

@@ -4,14 +4,12 @@ Returns `True` for any `Integer` greater than `+0`.
 `positive` is more efficient than `./greaterThan +0` or `./greaterThanEqual +1`.
 -}
 let not =
-        missing
-          sha256:f6f01e27ea5ff03c231b75dffff1eefb6d2f7f2933661df89783a6fb6d8ecad9
-      ? ../Bool/not.dhall
+      ../Bool/not.dhall
+        sha256:723df402df24377d8a853afed08d9d69a0a6d86e2e5b2bac8960b0d4756c7dc4
 
 let nonPositive =
-        missing
-          sha256:c410b952a3126497719475222b5a51b92f319df706210d79e16a8b16eb188f25
-      ? ./nonPositive.dhall
+      ./nonPositive.dhall
+        sha256:e00a852eed5b84ff60487097d8aadce53c9e5301f53ff4954044bd68949fac3b
 
 let positive
     : Integer → Bool

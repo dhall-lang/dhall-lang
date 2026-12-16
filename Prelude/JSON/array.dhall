@@ -13,14 +13,12 @@ in  JSON.render (JSON.array ([] : List JSON/Type))
 ```
 -}
 let JSON =
-        missing
-          sha256:544f20babf13e97f32a864308a2dd226abde641b339c9d5d4cc9946be0475e49
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:40edbc9371979426df63e064333b02689b969c4cfbbccfa481216d2d1a6e9759
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ../List/map.dhall
+      ../List/map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let array
     : List JSON → JSON

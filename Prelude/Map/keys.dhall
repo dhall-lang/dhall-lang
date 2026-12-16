@@ -1,18 +1,15 @@
 --| Get all of the keys of a `Map` as a `List`
 let Map =
-        missing
-          sha256:eb586ac70696cc35c231e291c93017b2420e1fe9ad5a75c98f8eaf4822e62ebc
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:210c7a9eba71efbb0f7a66b3dcf8b9d3976ffc2bc0e907aadfb6aa29c333e8ed
 
 let Entry =
-        missing
-          sha256:02b9a886b0a51a45c2a251cffefadfd1bf85f9394d3118a48504751b77dbd0bd
-      ? ./Entry.dhall
+      ./Entry.dhall
+        sha256:f334283bdd9cd88e6ea510ca914bc221fc2dab5fb424d24514b2e0df600d5346
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ../List/map
+      ../List/map
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let keys
     : ∀(k : Type) → ∀(v : Type) → Map k v → List k

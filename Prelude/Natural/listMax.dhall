@@ -3,14 +3,12 @@
 `List` is empty
 -}
 let max =
-        missing
-          sha256:23f1932c3a8c05894e6c9b0a02c08daec7f2bf38c3dff65553d5b2c7524c1878
-      ? ./max.dhall
+      ./max.dhall
+        sha256:1f3b18da330223ab039fad11693da72c7e68d516f50502c73f41a89a097b62f7
 
 let Optional/map =
-        missing
-          sha256:e9186f54841fadb6d7bce37aa3be2c17811d156858a27b6e61abf58067fecca0
-      ? ../Optional/map.dhall
+      ../Optional/map.dhall
+        sha256:501534192d988218d43261c299cc1d1e0b13d25df388937add784778ab0054fa
 
 let listMax
     : List Natural → Optional Natural

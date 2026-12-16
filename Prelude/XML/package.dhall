@@ -1,33 +1,25 @@
 { Type =
-      missing
-        sha256:31e089a08da3bd3e37f0829b0a083918a6dc4abe9dd7593a4e361c2caf0f0b7c
-    ? ./Type.dhall
+    ./Type.dhall
+      sha256:ab91a0edaf0513e0083b1dfae5efa160adc99b0e589775a4a699ab77cce528a9
 , attribute =
-      missing
-        sha256:43072bfdbb045c53f5e07bb6d1ae53bdcf67ea0f37a36849e0fee00a6c111337
-    ? ./attribute.dhall
+    ./attribute.dhall
+      sha256:f7b6c802ca5764d03d5e9a6e48d9cb167c01392f775d9c2c87b83cdaa60ea0cc
 , render =
-      missing
-        sha256:3504d2503de9cb8b5460a6f04955aeae74dda95a95cb31e705fdcb1a182a89cb
-    ? ./render.dhall
+    ./render.dhall
+      sha256:9ce4c5d1249b8362e8c05f7777d91492ffb9768ec8400a022fdb7f2cb487a4e0
 , element =
-      missing
-        sha256:3cde6b1fbbabdebc6cb7647516c80e283f2e28f456db7a22000d66a5eadd24dd
-    ? ./element.dhall
+    ./element.dhall
+      sha256:0b9aa4567f5cb4902fcb61ebe0dff2ac686b2fec1bb37d8b268c80f0266b47f5
 , leaf =
-      missing
-        sha256:18048c1f7b880ee26cda8061daa2a7c73248b050e9ecc391f61c12f76d179c98
-    ? ./leaf.dhall
+    ./leaf.dhall
+      sha256:6bea74388a5bdd97237b82934fc0c73ad10766eed8fbbc536d1d4c026aaa8271
 , text =
-      missing
-        sha256:6314cfb392072fbf9a7a6248d97ac2dd58a59652d2692de1c35cef4b70d59d8c
-    ? ./text.dhall
+    ./text.dhall
+      sha256:a59670560a08bfc815893dee1f3eae21a5252400f8a619d1cd7bdd9f48eea2ab
 , rawText =
-      missing
-        sha256:f2100161220d27041c7c596c3d949df6be810b1e4ca7c15c5343d889d7c37cd1
-    ? ./rawText.dhall
+    ./rawText.dhall
+      sha256:2af9d72c151677d4110039e361b7e9faaf2947e6c9d29aa72aea351ad797e05d
 , emptyAttributes =
-      missing
-        sha256:e58fad1098b42341c77ac057779d979237afc1df50346e97c719c23a7de7b4ca
-    ? ./emptyAttributes.dhall
+    ./emptyAttributes.dhall
+      sha256:11b86e2d3f3c75d47a1d580213d2a03fd2c36d64f3e9b6381de0ba23472f64d5
 }

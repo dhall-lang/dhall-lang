@@ -1,73 +1,55 @@
 { Type =
-      missing
-        sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-    ? ./Type.dhall
+    ./Type.dhall
+      sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 , all =
-      missing
-        sha256:86bfaf8d7956e6a1507afd0f73c383ad1a1e13a7bb4fde6f85e20e34e2c556f9
-    ? ./all.dhall
+    ./all.dhall
+      sha256:f2f9389d94f4deb5b918b2e50c1093b57e00b37ddd3ab2b43959993b1cb519b6
 , any =
-      missing
-        sha256:ab363fe9330945807ff86082708a3688a1e6921af8f22ae70a9e9a50d3e5d95b
-    ? ./any.dhall
+    ./any.dhall
+      sha256:7662b665840e41b12a28190eec3aaab9201fcb90c00a8ec3666d549e1020992f
 , concat =
-      missing
-        sha256:01fb4cb80f5f7b68b3448d8e0c13235ba05f91781f53bdfa1d4d4535e06a82dd
-    ? ./concat.dhall
+    ./concat.dhall
+      sha256:1173466e3970f8eec41013fb8b3513323dd9592c22966130090def84faf75c94
 , concatMap =
-      missing
-        sha256:ae61d8e6ddd0dd17b3608af294ecaacc6ea6951df65fa8c20e464589a3a5a56c
-    ? ./concatMap.dhall
+    ./concatMap.dhall
+      sha256:961c1201cc751550153ec47b61037edf8d43726600c4cf8ff033351ff9bf1a34
 , head =
-      missing
-        sha256:61862043502fe9267070566b29ae19c7046401b0a63d2423370a3190f1f61ff4
-    ? ./head.dhall
+    ./head.dhall
+      sha256:6b9551c97b89fe666d2e03392a4af5e87abfdbdb0aa0e29fc4b3aa1b318474e7
 , index =
-      missing
-        sha256:937a54edd545edff388269771ea50a53bd2467d4ed6e2f9ab378699a8bfc996e
-    ? ./index.dhall
+    ./index.dhall
+      sha256:d3adf0f0e92d6311af1299b5e5d7783a93c0f9d6a2c24dc448f85a79a4c6b42a
 , indexed =
-      missing
-        sha256:3a20af6d4ec426023e85ca58fa2c38bd61a832acd5411b6f0529e9154496676f
-    ? ./indexed.dhall
+    ./indexed.dhall
+      sha256:489cd3168a1f6ad879ddf9a6c00942895a6ce4cedca09d28d3e7c24f47b29320
 , last =
-      missing
-        sha256:32ed02b2a3c8e79fae7e2306fe75faed1c7cedf0dcf65fc43b98b629a6171aa1
-    ? ./last.dhall
+    ./last.dhall
+      sha256:f83115492b6e408d0b662a68440620f7f3df07b56e7ed66dab77a6e65b121250
 , length =
-      missing
-        sha256:1d10ff7c8cb55d2fb4f0d5c2089b14ad9c7803e38b7e84063081bc2e9b8973f1
-    ? ./length.dhall
+    ./length.dhall
+      sha256:eef3b857a164487cfdb960e3298c4731970b7a430011289cba35a9ad722ac989
 , make =
-      missing
-        sha256:1a888eeb90050993586c9369305d235ee100e3076387118193c7d53f879b64be
-    ? ./make.dhall
+    ./make.dhall
+      sha256:549de393673c4773c80a50ea578ea50d7f2c4c2eda31956e73fabc4e486f3b1e
 , map =
-      missing
-        sha256:4c62d689f48a8c3481931b6ca1bd5f5b382fd34a7d2b04c2c1596972ef282467
-    ? ./map.dhall
+    ./map.dhall
+      sha256:67da6c57ad834ad482661bf3d969b09add6fb109f830fab4f97c6220391b9226
 , reverse =
-      missing
-        sha256:5bfd900f28e4f3e897c76998241bed92522cf181507fd6f8c82ff939c1dfed56
-    ? ./reverse.dhall
+    ./reverse.dhall
+      sha256:ca1ef89c05cffa281f1d7e8472b5e538fc28caf77eb660b470fef86a43bccf7d
 , shifted =
-      missing
-        sha256:4448951c297559dbd26f5a39223c1ec8abaa5cf1296504d2300ee3ec4d66b244
-    ? ./shifted.dhall
+    ./shifted.dhall
+      sha256:fd745259af5e9818cb3d0c9a585739bbd9b8685f41f10d0c458b7cacea36eede
 , singleton =
-      missing
-        sha256:4c45706b04cf9e117a811eaac397218f836d74d18a9e1984da2ee6512095fd16
-    ? ./singleton.dhall
+    ./singleton.dhall
+      sha256:c9197aabe97695f7ca66f7419bf172d806b2c915594a8fc0d2ff6495db496ff2
 , toList =
-      missing
-        sha256:50f864f1a9daf6555aa5b3ba6b55331451c175bf8da6f0e69dae8593b056b641
-    ? ./toList.dhall
+    ./toList.dhall
+      sha256:0977fe14b77232a4451dcf409c43df4589c4b3cdde7b613aab8df183be1b53f5
 , unzip =
-      missing
-        sha256:042c0d512d44f18df5773120be40499dc9fc99244cb3fe2dbb505ee281fa33c2
-    ? ./unzip.dhall
+    ./unzip.dhall
+      sha256:122150101aadaecdf16817c62fed2255a107bbada6defbf7386c165d4c07340d
 , zip =
-      missing
-        sha256:6f0368ebd4797b187d20edb502e28d45adba3aaf0b42f298962a342538d28430
-    ? ./zip.dhall
+    ./zip.dhall
+      sha256:b6b160366de098517f6bfa620b45966ffd9a1b36ddbc35619730f883c22294c0
 }

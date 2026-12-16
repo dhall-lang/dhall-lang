@@ -3,9 +3,8 @@ Render an `Integer` value as a `JSON number`, according to the JSON standard, in
 which a number may not start with a plus sign (`+`).
 -}
 let Integer/nonNegative =
-        missing
-          sha256:0887689762015fe299ffff917ab134e09325b786ce966f70aa3d53d633d5bfcc
-      ? ../Integer/nonNegative.dhall
+      ../Integer/nonNegative.dhall
+        sha256:b463373f070df6b1c8c7082051e0810fee38b360bab35256187c8c2b6af5c663
 
 let renderInteger
     : Integer → Text

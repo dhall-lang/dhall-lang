@@ -1,13 +1,11 @@
 --| Apply a function across a list, keeping only the `Some` results.
 let List/unpackOptionals =
-        missing
-          sha256:badaca27f339540a7bf1865c76a78eb36b35502b47673e8534f94ea5afd1ce78
-      ? ./unpackOptionals.dhall
+      ./unpackOptionals.dhall
+        sha256:53bd7fca3a7a9e2562578438aa47e1fa0b863ac18a1a7c5c7ed6434f781665bc
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ./map.dhall
+      ./map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let mapMaybe
     : ∀(a : Type) → ∀(b : Type) → (a → Optional b) → List a → List b

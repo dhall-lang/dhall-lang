@@ -5,9 +5,8 @@ This function is particularly helpful when trying to generate Text where
 whitespace is significant, i.e. with nested indentation.
 -}
 let replicate =
-        missing
-          sha256:beada48b0c49a6b567518da50dbf62ef307e3382e16283ebeb9be8de56a460c3
-      ? ./replicate.dhall
+      ./replicate.dhall
+        sha256:988531428c8e0be86e996fb6f59141b670c4f5762cb0f76142ebb237f64a7a15
 
 let spaces
     : Natural → Text

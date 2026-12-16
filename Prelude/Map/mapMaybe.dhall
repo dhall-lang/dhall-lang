@@ -1,24 +1,20 @@
 --| Apply a function across the values of a `Map k v`, dropping
 --  entries whose values return `None`.
 let Map/empty =
-        missing
-          sha256:113e6926e1285371a318ee398ebdda39048622064fe3c8a4f1eae73db69de42b
-      ? ./empty.dhall
+      ./empty.dhall
+        sha256:4c612558b8bbe8f955550ed3fb295d57b1b864c85cd52615b52d0ee0e9682e52
 
 let Map/unpackOptionals =
-        missing
-          sha256:43206b9b2e68809ed3d66499739739f30d797516487e24d0095fefb0796f2c03
-      ? ./unpackOptionals.dhall
+      ./unpackOptionals.dhall
+        sha256:9a15e910878bdac087e9228c9d1e01bd5807758eba120ab9cafb0501a16c9e7d
 
 let Map/map =
-        missing
-          sha256:da064701b34c8779fbe3643237b490f45aca3065a0f5acd934e33f62ebb4fbb2
-      ? ./map.dhall
+      ./map.dhall
+        sha256:b45b6631af88ec653a4a32106cac858e092ef493d3c1052ea8b64c053d7cffd2
 
 let Map/Type =
-        missing
-          sha256:eb586ac70696cc35c231e291c93017b2420e1fe9ad5a75c98f8eaf4822e62ebc
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:210c7a9eba71efbb0f7a66b3dcf8b9d3976ffc2bc0e907aadfb6aa29c333e8ed
 
 let mapMaybe
     : ∀(k : Type) →

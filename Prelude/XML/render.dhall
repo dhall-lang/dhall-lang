@@ -19,34 +19,28 @@ in  XML.render
 
 -}
 let XML =
-        missing
-          sha256:31e089a08da3bd3e37f0829b0a083918a6dc4abe9dd7593a4e361c2caf0f0b7c
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:ab91a0edaf0513e0083b1dfae5efa160adc99b0e589775a4a699ab77cce528a9
 
 let Text/concatMap =
-        missing
-          sha256:772d5fc70e7ad2ce59e69911e4b0c0f6102f762d0d211fafb14c6822f11505ec
-      ? ../Text/concatMap.dhall
+      ../Text/concatMap.dhall
+        sha256:7a0b0b99643de69d6f94ba49441cd0fa0507cbdfa8ace0295f16097af37e226f
 
 let Text/concat =
-        missing
-          sha256:0074804437ba7fc8052c80e5b577371ce87419eddb7a1d887903043f176f2ade
-      ? ../Text/concat.dhall
+      ../Text/concat.dhall
+        sha256:731265b0288e8a905ecff95c97333ee2db614c39d69f1514cb8eed9259745fc0
 
 let element =
-        missing
-          sha256:3cde6b1fbbabdebc6cb7647516c80e283f2e28f456db7a22000d66a5eadd24dd
-      ? ./element.dhall
+      ./element.dhall
+        sha256:0b9aa4567f5cb4902fcb61ebe0dff2ac686b2fec1bb37d8b268c80f0266b47f5
 
 let text =
-        missing
-          sha256:6314cfb392072fbf9a7a6248d97ac2dd58a59652d2692de1c35cef4b70d59d8c
-      ? ./text.dhall
+      ./text.dhall
+        sha256:a59670560a08bfc815893dee1f3eae21a5252400f8a619d1cd7bdd9f48eea2ab
 
 let emptyAttributes =
-        missing
-          sha256:e58fad1098b42341c77ac057779d979237afc1df50346e97c719c23a7de7b4ca
-      ? ./emptyAttributes.dhall
+      ./emptyAttributes.dhall
+        sha256:11b86e2d3f3c75d47a1d580213d2a03fd2c36d64f3e9b6381de0ba23472f64d5
 
 let Attr = { mapKey : Text, mapValue : Text }
 

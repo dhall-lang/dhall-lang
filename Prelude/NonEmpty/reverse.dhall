@@ -1,13 +1,11 @@
 --| Reverse a `NonEmpty` list
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let List/drop =
-        missing
-          sha256:cebe2949b188e50ed555eb6c6067bde96c4baff8e2755e665a81146b051cd0c6
-      ? ../List/drop.dhall
+      ../List/drop.dhall
+        sha256:2eb607a0e7128b13811a9902c0f6857a774feb8b14f2d12a2599fe835b8e5244
 
 let reverse
     : ∀(a : Type) → NonEmpty a → NonEmpty a

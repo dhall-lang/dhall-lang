@@ -4,9 +4,8 @@ Returns `True` for any `Integer` less than `+0`.
 `negative` is more efficient than `./lessThan +0` or `./lessThanEqual -1`.
 -}
 let positive =
-        missing
-          sha256:248ffdb144c64b1a84039f34c0faedc85afb1a96ca8c5a27c48bc0c148b90670
-      ? ./positive.dhall
+      ./positive.dhall
+        sha256:7bdbf50fcdb83d01f74c7e2a92bf5c9104eff5d8c5b4587e9337f0caefcfdbe3
 
 let negative
     : Integer → Bool

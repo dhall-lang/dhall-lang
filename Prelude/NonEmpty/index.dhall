@@ -1,13 +1,11 @@
 --| Retrieve an element from a `NonEmpty` list using its 0-based index
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let List/index =
-        missing
-          sha256:691e32b6173660b0de2e65d9c974d4167961a728460f4922447ab377916765f9
-      ? ../List/index.dhall
+      ../List/index.dhall
+        sha256:0683cd59731ee23bdb1c6dd4bc0425d776cc723448591bfa0843b45db1b6f12f
 
 let index
     : Natural → ∀(a : Type) → NonEmpty a → Optional a

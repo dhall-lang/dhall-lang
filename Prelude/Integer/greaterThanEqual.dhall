@@ -2,9 +2,8 @@
 `greaterThanEqual` checks if one Integer is greater than or equal to another.
 -}
 let lessThanEqual =
-        missing
-          sha256:6684bfbb92e274523f24b8e86e948d67314c68ac377de72ed3b69c4edd7f6781
-      ? ./lessThanEqual.dhall
+      ./lessThanEqual.dhall
+        sha256:b0afcdf19bf82bb08256a794bb2352cc095702b9da54e277c0dd614635fed14d
 
 let greaterThanEqual
     : Integer → Integer → Bool

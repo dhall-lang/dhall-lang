@@ -1,125 +1,94 @@
 { all =
-      missing
-        sha256:d7b75dec4eb0c074f0052c042d5aae7ec7feea3f3fb649220df5d8bf6a0799f6
-    ? ./all.dhall
+    ./all.dhall
+      sha256:7ac5bb6f77e9ffe9e2356d90968d39764a9a32f75980206e6b12f815bb83dd15
 , any =
-      missing
-        sha256:d1fc4ba99040d9b96ab1561f974c31dbb57aae8a49dfa00242f9c806533bb4d3
-    ? ./any.dhall
+    ./any.dhall
+      sha256:b8e9e13b25e799f342a81f6eda4075906eb1a19dfdcb10a0ca25925eba4033b8
 , build =
-      missing
-        sha256:5ff76fc41d9ffc76179061f04f2585865143bc37c0fbbd68bbe83bb5ccbcacb9
-    ? ./build.dhall
+    ./build.dhall
+      sha256:8cf73fc1e115cfcb79bb9cd490bfcbd45c824e93c57a0e64c86c0c72e9ebbe42
 , concat =
-      missing
-        sha256:c346a5b163f6c9a04a6ea38ddedb76b56ce5fd8702eb7c24f71195d8e95f42b9
-    ? ./concat.dhall
+    ./concat.dhall
+      sha256:c9a7e6af40205377f04e32ecd1ef79382c73dd32ed330381d1356406ab662262
 , concatMap =
-      missing
-        sha256:7f2bbad0098af94c63bb304e3cb1070954dc070bb15aa1d5c71ea182ec735917
-    ? ./concatMap.dhall
+    ./concatMap.dhall
+      sha256:7ef61cde8caf5886bcb44c0350f8a51d2ac92e0d494addf385230c06ba5ca8b9
 , default =
-      missing
-        sha256:db4950119f8550656a9da8e21de7a3e739e21e5741f04d225528309958c37ff4
-    ? ./default.dhall
+    ./default.dhall
+      sha256:1cdb9b77bffeee86a7bcb757c38212b06bcc0d3d9c90081ded1cc84b43fe10c0
 , drop =
-      missing
-        sha256:cebe2949b188e50ed555eb6c6067bde96c4baff8e2755e665a81146b051cd0c6
-    ? ./drop.dhall
+    ./drop.dhall
+      sha256:2eb607a0e7128b13811a9902c0f6857a774feb8b14f2d12a2599fe835b8e5244
 , empty =
-      missing
-        sha256:cc54cd58557b86f25c14d7226e13a85b7d50bb56bc65387e9779ce97bb424c16
-    ? ./empty.dhall
+    ./empty.dhall
+      sha256:b2f561f35098c457353723c93a22bd5de28d26ecc5370814bef9dfda421e0147
 , filter =
-      missing
-        sha256:e2b505aa4c8020901b3de6d499967f09b6621d61163174e363d930f0c7ca3da3
-    ? ./filter.dhall
+    ./filter.dhall
+      sha256:f2fd8c93f305260fc4fdb425f0264c0dda0970fcc259bc958e0ed319cb7d7903
 , filterMap =
-      missing
-        sha256:db48a96f66b7d74ad49ba88ac77f9f17c84ba95020543f9273bde80f24abdde5
-    ? ./filterMap.dhall
+    ./filterMap.dhall
+      sha256:6c6aa3a24fed1c115dc7f884b39ff709d5c23d77b6e73443833dcad8f2f3c92f
 , fold =
-      missing
-        sha256:e5f08fb843b251a421e61fb7378cee7e3a0b5cf070d24ee46c5be26846a1462c
-    ? ./fold.dhall
+    ./fold.dhall
+      sha256:10bb945c25ab3943bd9df5a32e633cbfae112b7d3af38591784687e436a8d814
 , foldLeft =
-      missing
-        sha256:92237ad0ad0f71051162d1e06bad3782f3c94d1a0561b2e3b7294a3028df0c2e
-    ? ./foldLeft.dhall
+    ./foldLeft.dhall
+      sha256:3c6ab57950fe644906b7bbdef0b9523440b6ee17773ebb8cbd41ffacb8bfab61
 , generate =
-      missing
-        sha256:e5ee181f6992ea376eccdf6a2c0aeffc145809f6427cf4221569398d7522f721
-    ? ./generate.dhall
+    ./generate.dhall
+      sha256:91b9c2b88122539ef1782fdd837b61888102b36d0240aa64f9fbd3905c0ad9c1
 , head =
-      missing
-        sha256:c09eb1381ceade7482e582d1fcb018da51be124771f805b04662ce54c9d30b55
-    ? ./head.dhall
+    ./head.dhall
+      sha256:0d2e65ba0aea908377e46d22020dc3ad970284f4ee4eb8e6b8c51e53038c0026
 , index =
-      missing
-        sha256:691e32b6173660b0de2e65d9c974d4167961a728460f4922447ab377916765f9
-    ? ./index.dhall
+    ./index.dhall
+      sha256:0683cd59731ee23bdb1c6dd4bc0425d776cc723448591bfa0843b45db1b6f12f
 , indexed =
-      missing
-        sha256:c632ad98878b83ea42e1bdbb62a55adb71b566feaa88cee42090f7ceabb5aafe
-    ? ./indexed.dhall
+    ./indexed.dhall
+      sha256:58bb44457fa81adf26f5123c1b2e8bef0c5aa22dac5fa5ebdfb7da84563b027f
 , iterate =
-      missing
-        sha256:063821b5c77131486b044c9112dac1b3de2caee4d31c45fabee4ce80cc858551
-    ? ./iterate.dhall
+    ./iterate.dhall
+      sha256:a76d51e911217ade21b128f0da7dab4077d594d593e2c98936e2de02e7d20b2d
 , last =
-      missing
-        sha256:abb8efaac4b289ab1019d8418e03f7444bffbf6c0ce84e2c4899a44ae63d997d
-    ? ./last.dhall
+    ./last.dhall
+      sha256:741226b741af152a1638491cdff7f3aa74baf080ada2e63429483f3d195a984d
 , length =
-      missing
-        sha256:e9b864f7005a4ae0e69acac5ff07f79056eb527b0ba4d50d5f9d95c127bf6249
-    ? ./length.dhall
+    ./length.dhall
+      sha256:42c6812c7a9e3c6e6fad88f77c5b3849503964e071cb784e22c38c888a401461
 , map =
-      missing
-        sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-    ? ./map.dhall
+    ./map.dhall
+      sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 , mapMaybe =
-      missing
-        sha256:16c1689528930db4eec1c9bd5f19b8606c0ff1769e2785cbe753dc31a606794b
-    ? ./mapMaybe.dhall
+    ./mapMaybe.dhall
+      sha256:01bd691fe4cfea6ef8cf1e62741187aea23d216c2c91375c08fcee7d824a6708
 , mapWithIndex =
-      missing
-        sha256:fd96b04b167b51eddab7bc7e56ac0ec9b4faf8b6dfb6470d2354c97c0f66607f
-    ? ./mapWithIndex.dhall
+    ./mapWithIndex.dhall
+      sha256:093c0944f1c2747dcd16395debf504a1ce5fa045b12ea6fd5fde2a914f2884a8
 , null =
-      missing
-        sha256:9abacfaa798d5cb3c770a196fd15811392d6299fe33503924cee7761e7d386ba
-    ? ./null.dhall
+    ./null.dhall
+      sha256:2338e39637e9a50d66ae1482c0ed559bbcc11e9442bfca8f8c176bbcd9c4fc80
 , partition =
-      missing
-        sha256:d044e46f85e327ae5ccf9bd2bebc1bea9d3911925401268aa2501d064fb39b43
-    ? ./partition.dhall
+    ./partition.dhall
+      sha256:932959df026c868b071837074eff2221c91a34da29df0aeb108fd1261743b6a9
 , replicate =
-      missing
-        sha256:477301f812180384165fe485d26b0ee391ec8592bf14b296e593b2f1e411ebf2
-    ? ./replicate.dhall
+    ./replicate.dhall
+      sha256:a3c5926a3eada341f10605ea3d6161dfc6d894a4e7bfa5cf03839cdb2daf565c
 , reverse =
-      missing
-        sha256:effefe6a8c395fdd4ef021029a2c4f897bcb3252d9a20377230ca9a43c80a48e
-    ? ./reverse.dhall
+    ./reverse.dhall
+      sha256:ad99d224d61852de6696da5a7d04c98dbe676fe67d5e4ef4f19e9aaa27006e9d
 , shifted =
-      missing
-        sha256:7e79cfac888d198d0cf1564bb393d55399c64c965c6e69014a31a93377252d2e
-    ? ./shifted.dhall
+    ./shifted.dhall
+      sha256:3d744293565bb4a4d7fbecd181956750f80380b0a5f1dc6509cfef63c597c104
 , take =
-      missing
-        sha256:71c566b8de9fdec3870eab4da9807b22c6b43aeabf5fe4bb676f4f38bc977173
-    ? ./take.dhall
+    ./take.dhall
+      sha256:8e0dec2bb5e74f3bbb13559728510c631a07107789e85707be57a616aef75cd8
 , unpackOptionals =
-      missing
-        sha256:badaca27f339540a7bf1865c76a78eb36b35502b47673e8534f94ea5afd1ce78
-    ? ./unpackOptionals.dhall
+    ./unpackOptionals.dhall
+      sha256:53bd7fca3a7a9e2562578438aa47e1fa0b863ac18a1a7c5c7ed6434f781665bc
 , unzip =
-      missing
-        sha256:abbfe9971e22c01414e113a5097e1710c594266aca8580b3af537270c04f73ff
-    ? ./unzip.dhall
+    ./unzip.dhall
+      sha256:662dd9e23d77e01a4e16cafd2fc15e3f2d18a6c40164a8e8506727ef17856581
 , zip =
-      missing
-        sha256:208c98c3e32447395f18105601a298b1e509faf9518dca510d2fd1562308c33e
-    ? ./zip.dhall
+    ./zip.dhall
+      sha256:7598b4c0981afcf3c3e2327d93973f9a3c32308a605aeb54c85009c19a27576f
 }

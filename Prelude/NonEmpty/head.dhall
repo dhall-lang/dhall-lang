@@ -1,8 +1,7 @@
 --| Retrieve the first element of the `NonEmpty` list
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let head
     : ∀(a : Type) → NonEmpty a → a

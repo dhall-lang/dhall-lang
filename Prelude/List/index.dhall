@@ -1,8 +1,7 @@
 --| Retrieve an element from a `List` using its 0-based index
 let drop =
-        missing
-          sha256:cebe2949b188e50ed555eb6c6067bde96c4baff8e2755e665a81146b051cd0c6
-      ? ./drop.dhall
+      ./drop.dhall
+        sha256:2eb607a0e7128b13811a9902c0f6857a774feb8b14f2d12a2599fe835b8e5244
 
 let index
     : Natural → ∀(a : Type) → List a → Optional a

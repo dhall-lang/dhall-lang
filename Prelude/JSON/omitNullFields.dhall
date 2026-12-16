@@ -3,19 +3,16 @@ This utility omits all `null` record fields, which is often the idiomatic way
 for a configuration to encode absent fields
 -}
 let JSON =
-        missing
-          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
-      ? ./core.dhall
+      ./core.dhall
+        sha256:cc744c39c2ff17e161b00abd02bad8cec21e96026925d68bb3b97045b8b92741
 
 let List/concatMap =
-        missing
-          sha256:7f2bbad0098af94c63bb304e3cb1070954dc070bb15aa1d5c71ea182ec735917
-      ? ../List/concatMap.dhall
+      ../List/concatMap.dhall
+        sha256:7ef61cde8caf5886bcb44c0350f8a51d2ac92e0d494addf385230c06ba5ca8b9
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ../List/map.dhall
+      ../List/map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let omitNullFields
     : JSON.Type → JSON.Type

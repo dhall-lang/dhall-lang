@@ -1,8 +1,7 @@
 --| Transform a list by applying a function to each element with its index
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ./map.dhall
+      ./map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let List/mapWithIndex
     : ∀(a : Type) → ∀(b : Type) → (Natural → a → b) → List a → List b
@@ -17,14 +16,12 @@ let List/mapWithIndex
           (List/indexed a xs)
 
 let List/empty =
-        missing
-          sha256:cc54cd58557b86f25c14d7226e13a85b7d50bb56bc65387e9779ce97bb424c16
-      ? ./empty.dhall
+      ./empty.dhall
+        sha256:b2f561f35098c457353723c93a22bd5de28d26ecc5370814bef9dfda421e0147
 
 let List/replicate =
-        missing
-          sha256:477301f812180384165fe485d26b0ee391ec8592bf14b296e593b2f1e411ebf2
-      ? ./replicate.dhall
+      ./replicate.dhall
+        sha256:a3c5926a3eada341f10605ea3d6161dfc6d894a4e7bfa5cf03839cdb2daf565c
 
 let example0 =
         assert

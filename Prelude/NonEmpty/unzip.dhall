@@ -1,13 +1,11 @@
 --| Unzip a `NonEmpty` list into two separate `NonEmpty` lists
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let NonEmpty/map =
-        missing
-          sha256:4c62d689f48a8c3481931b6ca1bd5f5b382fd34a7d2b04c2c1596972ef282467
-      ? ./map.dhall
+      ./map.dhall
+        sha256:67da6c57ad834ad482661bf3d969b09add6fb109f830fab4f97c6220391b9226
 
 let unzip
     : ∀(a : Type) →

@@ -1,73 +1,55 @@
 { Bool =
-      missing
-        sha256:7df41246e809080247723194ee04914351fdcde7467821b602038008041f10be
-    ? ./Bool/package.dhall
+    ./Bool/package.dhall
+      sha256:983c2994ab81d171ea2a079215c350bb0672f5e69762dbba5ffb4bc66a3c16b4
 , Date =
-      missing
-        sha256:1a7824c603a1cf18d3751505d34900d806ce64b72bf49632cc0538be0993b2fb
-    ? ./Date/package.dhall
+    ./Date/package.dhall
+      sha256:fc0c5efc924fa99aa8e5dea5d78c3dc1a24cb550028342b90149ea78cb5ca873
 , Double =
-      missing
-        sha256:d7efa88080ed87aa1f9cc693575a3786e4d8aabd4b75cf68dca62567724f66e5
-    ? ./Double/package.dhall
+    ./Double/package.dhall
+      sha256:b8d20ab3216083622ae371fb42a6732bc67bb2d66e84989c8ddba7556a336cf7
 , Function =
-      missing
-        sha256:c589e1c669e8802d82783c5c0e8fd0fb12f8b7007c4367f8f1f003830e8e11ba
-    ? ./Function/package.dhall
+    ./Function/package.dhall
+      sha256:6c17e346e7018459540e469b2b8fe4262ed952176dc97fb21ab6e516d0ed8132
 , Integer =
-      missing
-        sha256:911f89bc27409505389cdea5fdad45db4cf1a35d0b9112328b69de6aa185b615
-    ? ./Integer/package.dhall
+    ./Integer/package.dhall
+      sha256:7c55b50c2b7cda5d90c204d368315a849eaa6d340d631a705344df6c03e11ce1
 , JSON =
-      missing
-        sha256:778a6852925201a16638dd4d18f3a1c554c4eebbc04f277826a1b1eeb68eb6a2
-    ? ./JSON/package.dhall
+    ./JSON/package.dhall
+      sha256:8cee365cef3fb71c891bf32c0576bffc8ce7f22ac690c854b5fd29cbc86a06ff
 , List =
-      missing
-        sha256:fc46d4afc9224045725c84f9cd0ec6252e4d7216618ccfec9ccac85295c47286
-    ? ./List/package.dhall
+    ./List/package.dhall
+      sha256:e7709ab7f44deb5335deb85fd437d5de0a12a0e1357e5adb5f6357aa8c4f33b8
 , Location =
-      missing
-        sha256:57993e33ca56956effd2547769f64161aa39e2c5013e8d3b7d79500b6ae4cb39
-    ? ./Location/package.dhall
+    ./Location/package.dhall
+      sha256:0eb4e4a60814018009c720f6820aaa13cf9491eb1b09afb7b832039c6ee4d470
 , Map =
-      missing
-        sha256:d7ca516acaeb753c76f517579272cf46518c6c22dbb255e47222069a56fb0a1c
-    ? ./Map/package.dhall
+    ./Map/package.dhall
+      sha256:9229ead8b8df85e33e6d21ae0cf5c2d9e4f8caf2c744f74a2494a9555315745a
 , Monoid =
-      missing
-        sha256:16defa77901da92704fb64376c4ad44b92d9d72994a407906d69c94e7619f787
-    ? ./Monoid.dhall
+    ./Monoid.dhall
+      sha256:26fafa098600ef7a54ef9dba5ada416bbbdd21df1af306c052420c61553ad4af
 , Natural =
-      missing
-        sha256:325c96ab3c39c4c0e414989e17d0e470d101947c3327f3f02b474af0b18908f3
-    ? ./Natural/package.dhall
+    ./Natural/package.dhall
+      sha256:30392dd44280b05158f1af586698d8ec98e2f6aa53e1a8dcba35925e8f16fec9
 , NonEmpty =
-      missing
-        sha256:9b06dbc21ecf75804fe20ed9da64db776a58f84a2e278313d931515a628458db
-    ? ./NonEmpty/package.dhall
+    ./NonEmpty/package.dhall
+      sha256:4f6e488e60294e4b5f07d61c44b9518b7ab6637d5b5be081ae251ad2bcce1c3d
 , Operator =
-      missing
-        sha256:e4e08c80ccd5de649c28d9a60b616341832030b7c4e2ecbde33c41ee4467d2d0
-    ? ./Operator/package.dhall
+    ./Operator/package.dhall
+      sha256:861f724704a7b4755c96f173e54d03f314492a2d046723404c31ff612b7bf2e6
 , Optional =
-      missing
-        sha256:1a6999628e55026c514527f67b1a04fda9fd4f7faac16c10e1a1a96a662a3c07
-    ? ./Optional/package.dhall
+    ./Optional/package.dhall
+      sha256:0088389de098591fb9dec2101e68fabacfa2ade01c0d8cfe7bf95e782f53edac
 , Text =
-      missing
-        sha256:8111609751988d1130bb3ee8a807ebbd74e47353fb3c04fbc6ddf35ccc9f1a85
-    ? ./Text/package.dhall
+    ./Text/package.dhall
+      sha256:d836c88dffdc133874b1de828302a9f29abcc54526c35b77f8b5f03920ff7c5e
 , Time =
-      missing
-        sha256:4faed52ed8ba90d3a7e3f00623d4bec4db044412190e9d274201c98ccb6b8eb9
-    ? ./Time/package.dhall
+    ./Time/package.dhall
+      sha256:6715c4c71a113429fef8b94e4561a93c288942dad9dfd75ac545de96c5b5652a
 , TimeZone =
-      missing
-        sha256:01938cd1f8d39b7f5ebc3eeedf24c2c15dac1b90e14f8572943816b2bf0145ee
-    ? ./TimeZone/package.dhall
+    ./TimeZone/package.dhall
+      sha256:c17fd403c637856f34c8287168b92974e8c1a3a7331967f75276d179057084fd
 , XML =
-      missing
-        sha256:5c4148237adfcb41ce5e4dd6a5433d0a9e42ad07c043deee9854381dafe66634
-    ? ./XML/package.dhall
+    ./XML/package.dhall
+      sha256:6dfe6817d102e676fc50c3195f300c9953bc2f78f6ef7f9e245c29f1ce36468f
 }

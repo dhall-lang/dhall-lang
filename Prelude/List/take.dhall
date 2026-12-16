@@ -1,8 +1,7 @@
 --| Truncate a list to the first `n` elements
 let Natural/lessThan =
-        missing
-          sha256:bd63841e364b02aeeb76947b32bf53fe0364f487b2fd0af09f339e54c0cb4e20
-      ? ../Natural/lessThan.dhall
+      ../Natural/lessThan.dhall
+        sha256:3381b66749290769badf8855d8a3f4af62e8de52d1364d838a9d1e20c94fa70c
 
 let take
     : ∀(n : Natural) → ∀(a : Type) → List a → List a

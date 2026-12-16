@@ -1,13 +1,11 @@
 --| Transform a list by applying a function to each element and omitting None results.
 let List/concatMap =
-        missing
-          sha256:7f2bbad0098af94c63bb304e3cb1070954dc070bb15aa1d5c71ea182ec735917
-      ? ./concatMap.dhall
+      ./concatMap.dhall
+        sha256:7ef61cde8caf5886bcb44c0350f8a51d2ac92e0d494addf385230c06ba5ca8b9
 
 let Optional/toList =
-        missing
-          sha256:65d5e5b78ff88fc5e4865865b5da61ce276058a8a0af8c48073fdb2f342ed6db
-      ? ../Optional/toList.dhall
+      ../Optional/toList.dhall
+        sha256:d78f160c619119ef12389e48a629ce293d69f7624c8d016b7a4767ab400344c4
 
 let filterMap
     : ∀(a : Type) → ∀(b : Type) → (a → Optional b) → List a → List b

@@ -65,9 +65,8 @@ let Tagged
     = λ(a : Type) →
         { field : Text
         , nesting :
-              missing
-                sha256:484c35116d6ecf8d41342221db598891fed0cbafd5e9521d993de002bf2852aa
-            ? ./Nesting.dhall
+            ./Nesting.dhall
+              sha256:6284802edd41d5d725aa1ec7687e614e21ad1be7e14dd10996bfa9625105c335
         , contents : a
         }
 

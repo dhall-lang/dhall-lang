@@ -19,14 +19,12 @@ in  XML.render
 ```
 -}
 let XML =
-        missing
-          sha256:31e089a08da3bd3e37f0829b0a083918a6dc4abe9dd7593a4e361c2caf0f0b7c
-      ? ./Type.dhall
+      ./Type.dhall
+        sha256:ab91a0edaf0513e0083b1dfae5efa160adc99b0e589775a4a699ab77cce528a9
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ../List/map.dhall
+      ../List/map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let Args =
         { attributes : List { mapKey : Text, mapValue : Text }

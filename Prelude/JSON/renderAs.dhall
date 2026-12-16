@@ -1,48 +1,39 @@
 --| Render a `JSON` value as `Text` in either JSON or YAML format.
 let JSON =
-        missing
-          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
-      ? ./core.dhall
+      ./core.dhall
+        sha256:cc744c39c2ff17e161b00abd02bad8cec21e96026925d68bb3b97045b8b92741
 
 let Function/identity =
-        missing
-          sha256:07b691c560511e119a736d0f7626e380cb2f777cef43bf0dc3fe7e3b192cba90
-      ? ../Function/identity.dhall
+      ../Function/identity.dhall
+        sha256:f78b96792b459cb664f41c6119bd8897dd04353a3343521d436cd82ad71cb4d4
 
 let Text/concatMap =
-        missing
-          sha256:772d5fc70e7ad2ce59e69911e4b0c0f6102f762d0d211fafb14c6822f11505ec
-      ? ../Text/concatMap.dhall
+      ../Text/concatMap.dhall
+        sha256:7a0b0b99643de69d6f94ba49441cd0fa0507cbdfa8ace0295f16097af37e226f
 
 let List/map =
-        missing
-          sha256:791ef885c10c602ac1900b0b729565e0769bad85a73d00408f0229f4925c7ad3
-      ? ../List/map.dhall
+      ../List/map.dhall
+        sha256:669558f0f6625016640a477a371dfcb246cfb0efc3e3d390a13a7138e0b37f3f
 
 let NonEmpty =
-        missing
-          sha256:10830b7221a837555a6bda8dee1197ccb0d6ad9fca26d7ead795a4ad4197f1e3
-      ? ../NonEmpty/Type.dhall
+      ../NonEmpty/Type.dhall
+        sha256:e2e247455a858317e470e0e4affca8ac07f9f130570ece9cb7ac1f4ea3deb87f
 
 let NonEmpty/toList =
-        missing
-          sha256:50f864f1a9daf6555aa5b3ba6b55331451c175bf8da6f0e69dae8593b056b641
-      ? ../NonEmpty/toList.dhall
+      ../NonEmpty/toList.dhall
+        sha256:0977fe14b77232a4451dcf409c43df4589c4b3cdde7b613aab8df183be1b53f5
 
 let NonEmpty/concat =
-        missing
-          sha256:01fb4cb80f5f7b68b3448d8e0c13235ba05f91781f53bdfa1d4d4535e06a82dd
-      ? ../NonEmpty/concat.dhall
+      ../NonEmpty/concat.dhall
+        sha256:1173466e3970f8eec41013fb8b3513323dd9592c22966130090def84faf75c94
 
 let NonEmpty/map =
-        missing
-          sha256:4c62d689f48a8c3481931b6ca1bd5f5b382fd34a7d2b04c2c1596972ef282467
-      ? ../NonEmpty/map.dhall
+      ../NonEmpty/map.dhall
+        sha256:67da6c57ad834ad482661bf3d969b09add6fb109f830fab4f97c6220391b9226
 
 let NonEmpty/singleton =
-        missing
-          sha256:4c45706b04cf9e117a811eaac397218f836d74d18a9e1984da2ee6512095fd16
-      ? ../NonEmpty/singleton.dhall
+      ../NonEmpty/singleton.dhall
+        sha256:c9197aabe97695f7ca66f7419bf172d806b2c915594a8fc0d2ff6495db496ff2
 
 let List/uncons
     : ∀(a : Type) → List a → Optional (NonEmpty a)
@@ -184,9 +175,8 @@ let addIndent = addPrefix "  "
 let indentTail = NonEmpty/mapTail Text addIndent
 
 let Format =
-        missing
-          sha256:83d95514fe6ec8961be4bd56d33d4f3491c424526e514b545c3eaf6fcbeb1895
-      ? ./Format.dhall
+      ./Format.dhall
+        sha256:d7936b510cfc091faa994652af0eb5feb889cd44bc989edbe4f1eb8c5623caac
 
 let ObjectField = { mapKey : Text, mapValue : Block }
 

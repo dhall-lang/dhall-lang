@@ -1,18 +1,15 @@
 --| This renders JSON on a single line
 let JSON =
-        missing
-          sha256:2b2bb48842fdd69ace3e0d5941691a7778c2e00fa4c2a2b3394585e77683ea40
-      ? ./core.dhall
+      ./core.dhall
+        sha256:cc744c39c2ff17e161b00abd02bad8cec21e96026925d68bb3b97045b8b92741
 
 let Text/concatMapSep =
-        missing
-          sha256:45bc86bfcabf7c2c9046e811bb3658786022206d53d7923202732c3ff659a171
-      ? ../Text/concatMapSep
+      ../Text/concatMapSep
+        sha256:e578fe570d9e03d284f6d5ab309b588e435bb3d25c8dccb3995cb1624bda3bb1
 
 let renderInteger =
-        missing
-          sha256:c1952a5bb7bfab60cbab2130327823aa1b00b60ddc617714ebc1da9c583bd0ab
-      ? ./renderInteger.dhall
+      ./renderInteger.dhall
+        sha256:15b8d2ae46d5002832741927af787761df49798c911e2bf85db7a7b9cb5c078c
 
 let renderCompact
     : JSON.Type → Text

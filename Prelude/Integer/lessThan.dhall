@@ -1,8 +1,7 @@
 --| `lessThan` checks if one Integer is less than another.
 let greaterThan =
-        missing
-          sha256:dd27d9f6e5757875a4bc2ba4d19671560fac678bb9c894552ee463834e94f39c
-      ? ./greaterThan.dhall
+      ./greaterThan.dhall
+        sha256:82cb1f629da7d4be0bf5da70eaa105f15b9835b7e4085f04a833c03d4f3ee001
 
 let lessThan
     : Integer → Integer → Bool

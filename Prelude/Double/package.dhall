@@ -1,5 +1,4 @@
 { show =
-      missing
-        sha256:d1049dcb4997148c16df38ab45f4ea7255ab92d485c6eebdf85813f837720bc3
-    ? ./show.dhall
+    ./show.dhall
+      sha256:ae645813cc4d8505a265df4d7564c95482f62bb3e07fc81681959599b6cee04f
 }
