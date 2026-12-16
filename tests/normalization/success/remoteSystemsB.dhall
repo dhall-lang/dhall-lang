@@ -23,84 +23,50 @@ let _ = < Empty | NonEmpty : Text >
 
 let _ = _.NonEmpty
 
-in  λ(_ : List _@5) →
+let _ =
+      λ(_ : Text) →
+        let _ = _@1 _
+
+        let _ = λ(_ : Text) → let _ = "${_@2},${_}" let _ = _@4 _ in _
+
+        let _ = { Empty = _@1, NonEmpty = _ }
+
+        let _ = λ(_ : _@5) → let _ = merge _@1 _ in _
+
+        in  _
+
+in  λ(_ : List _@6) →
       List/fold
-        _@6
+        _@7
         _
         Text
-        ( λ(_ : _@6) →
+        ( λ(_ : _@7) →
           λ(_ : Text) →
             ''
             ${merge
                 { None = _@1.host, Some = λ(_ : Text) → "${_}@${_@2.host}" }
                 _@1.user} ${merge
-                              _@6
-                              ( _@5
-                                  _@1.platforms
-                                  _@4
-                                  ( λ(_ : Text) →
-                                    λ(_ : _@5) →
-                                      merge
-                                        { Empty = _@5 _@1
-                                        , NonEmpty =
-                                            λ(_ : Text) → _@6 "${_@2},${_}"
-                                        }
-                                        _
-                                  )
-                                  _@4.Empty
+                              _@7
+                              ( _@6 _@1.platforms _@5 _@3 _@5.Empty
                               )} ${_@1.key} ${Integer/show
                                                 ( Natural/toInteger _@1.cores
                                                 )} ${Integer/show
                                                        ( Natural/toInteger
                                                            _@1.speedFactor
                                                        )} ${merge
-                                                              _@6
-                                                              ( _@5
+                                                              _@7
+                                                              ( _@6
                                                                   _@1.supportedFeatures
-                                                                  _@4
-                                                                  ( λ ( _
-                                                                      : Text
-                                                                      ) →
-                                                                    λ(_ : _@5) →
-                                                                      merge
-                                                                        { Empty =
-                                                                            _@5
-                                                                              _@1
-                                                                        , NonEmpty =
-                                                                            λ ( _
-                                                                              : Text
-                                                                              ) →
-                                                                              _@6
-                                                                                "${_@2},${_}"
-                                                                        }
-                                                                        _
-                                                                  )
-                                                                  _@4.Empty
+                                                                  _@5
+                                                                  _@3
+                                                                  _@5.Empty
                                                               )} ${merge
-                                                                     _@6
-                                                                     ( _@5
+                                                                     _@7
+                                                                     ( _@6
                                                                          _@1.mandatoryFeatures
-                                                                         _@4
-                                                                         ( λ ( _
-                                                                             : Text
-                                                                             ) →
-                                                                           λ ( _
-                                                                             : _@5
-                                                                             ) →
-                                                                             merge
-                                                                               { Empty =
-                                                                                   _@5
-                                                                                     _@1
-                                                                               , NonEmpty =
-                                                                                   λ ( _
-                                                                                     : Text
-                                                                                     ) →
-                                                                                     _@6
-                                                                                       "${_@2},${_}"
-                                                                               }
-                                                                               _
-                                                                         )
-                                                                         _@4.Empty
+                                                                         _@5
+                                                                         _@3
+                                                                         _@5.Empty
                                                                      )}
             ${_}''
         )
